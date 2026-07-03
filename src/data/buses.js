@@ -1,28 +1,28 @@
 const buses = [
   {
     id: "101",
-    driver: "Amit Shah",
+    driver: "Amit",
     location: "Manjalpur, Vadodara",
     status: "On Route",
     coords: { lat: 22.2725, lng: 73.1958 }
   },
   {
     id: "102",
-    driver: "Suresh Patel",
+    driver: "Suresh",
     location: "Borivali, Mumbai",
     status: "Stopped",
     coords: { lat: 19.2307, lng: 72.8567 }
   },
   {
     id: "103",
-    driver: "Rajesh Kumar",
+    driver: "Rajesh",
     location: "Hyaat Palace, Vasna-Gotri Road, Vadodara",
     status: "On Route",
     coords: { lat: 22.2998, lng: 73.1279 }
   },
   {
     id: "104",
-    driver: "Vikram Singh",
+    driver: "Vikram",
     location: "Alkapuri, Vadodara",
     status: "Delayed",
     coords: { lat: 22.3119, lng: 73.1723 }

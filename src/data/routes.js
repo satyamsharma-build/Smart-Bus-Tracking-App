@@ -13,6 +13,9 @@ const routes = [
         name: "Route 1 - North Campus",
         source: "College Main Gate",
         totalStops: 4,
+        driver: "Amit Kumar",
+        busId: "GJ-06-MC-9300",
+        destination: "Location D - Final Stop",
         // Road-snapped coordinates (verified via OSRM routing API)
         landmarks: [
             { name: "College Main Gate (Start)", lat: 22.312131, lng: 73.1723 },
@@ -27,6 +30,9 @@ const routes = [
         name: "Route 2 - South Campus",
         source: "College Main Gate",
         totalStops: 4,
+        driver: "Rajesh Patel",
+        busId: "GJ-06-MC-1030",
+        destination: "Location D - Final Stop",
         landmarks: [
             { name: "College Main Gate (Start)", lat: 22.3119, lng: 73.1723 },
             { name: "Location A - Manjalpur", lat: 22.2725, lng: 73.1958 },
@@ -40,6 +46,9 @@ const routes = [
         name: "Route 3 - East Campus",
         source: "College Main Gate",
         totalStops: 4,
+        driver: "Vikram Shah",
+        busId: "GJ-06-MC-2040",
+        destination: "Location D - Final Stop",
         landmarks: [
             { name: "College Main Gate (Start)", lat: 22.3119, lng: 73.1723 },
             { name: "Location A - Waghodia Road", lat: 22.3050, lng: 73.2100 },
