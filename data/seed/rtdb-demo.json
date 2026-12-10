@@ -1,0 +1,3996 @@
+{
+  "metadata": {
+    "dataset": "vadodara-demo-corridors",
+    "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+    "version": 1,
+    "generatedAt": 1789948800000,
+    "counts": {
+      "users": 93,
+      "students": 52,
+      "staff": 16,
+      "drivers": 22,
+      "admins": 3,
+      "routes": 18,
+      "stops": 115,
+      "buses": 45,
+      "assignments": 36,
+      "activeBuses": 20,
+      "liveLocations": 20
+    }
+  },
+  "users": {
+    "student-01": {
+      "name": "Vihaan Shah",
+      "email": "student01.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010001",
+      "assignedBusId": "bus-01",
+      "assignedRouteId": "route-1",
+      "createdAt": 1767312000000
+    },
+    "student-02": {
+      "name": "Aditya Mehta",
+      "email": "student02.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010002",
+      "assignedBusId": "bus-02",
+      "assignedRouteId": "route-2",
+      "createdAt": 1767398400000
+    },
+    "student-03": {
+      "name": "Kabir Joshi",
+      "email": "student03.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010003",
+      "assignedBusId": "bus-03",
+      "assignedRouteId": "route-3",
+      "createdAt": 1767484800000
+    },
+    "student-04": {
+      "name": "Arjun Desai",
+      "email": "student04.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010004",
+      "assignedBusId": "bus-04",
+      "assignedRouteId": "route-4",
+      "createdAt": 1767571200000
+    },
+    "student-05": {
+      "name": "Reyansh Trivedi",
+      "email": "student05.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010005",
+      "assignedBusId": "bus-05",
+      "assignedRouteId": "route-5",
+      "createdAt": 1767657600000
+    },
+    "student-06": {
+      "name": "Vivaan Bhatt",
+      "email": "student06.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010006",
+      "assignedBusId": "bus-06",
+      "assignedRouteId": "route-6",
+      "createdAt": 1767744000000
+    },
+    "student-07": {
+      "name": "Shaurya Raval",
+      "email": "student07.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010007",
+      "assignedBusId": "bus-07",
+      "assignedRouteId": "route-7",
+      "createdAt": 1767830400000
+    },
+    "student-08": {
+      "name": "Ishaan Parmar",
+      "email": "student08.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010008",
+      "assignedBusId": "bus-08",
+      "assignedRouteId": "route-8",
+      "createdAt": 1767916800000
+    },
+    "student-09": {
+      "name": "Advait Solanki",
+      "email": "student09.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010009",
+      "assignedBusId": "bus-09",
+      "assignedRouteId": "route-9",
+      "createdAt": 1768003200000
+    },
+    "student-10": {
+      "name": "Harsh Chauhan",
+      "email": "student10.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010010",
+      "assignedBusId": "bus-10",
+      "assignedRouteId": "route-10",
+      "createdAt": 1768089600000
+    },
+    "student-11": {
+      "name": "Parth Dave",
+      "email": "student11.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010011",
+      "assignedBusId": "bus-11",
+      "assignedRouteId": "route-11",
+      "createdAt": 1768176000000
+    },
+    "student-12": {
+      "name": "Yash Vyas",
+      "email": "student12.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010012",
+      "assignedBusId": "bus-12",
+      "assignedRouteId": "route-12",
+      "createdAt": 1768262400000
+    },
+    "student-13": {
+      "name": "Meet Pandya",
+      "email": "student13.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010013",
+      "assignedBusId": "bus-13",
+      "assignedRouteId": "route-13",
+      "createdAt": 1768348800000
+    },
+    "student-14": {
+      "name": "Jay Amin",
+      "email": "student14.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010014",
+      "assignedBusId": "bus-14",
+      "assignedRouteId": "route-14",
+      "createdAt": 1768435200000
+    },
+    "student-15": {
+      "name": "Karan Rana",
+      "email": "student15.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010015",
+      "assignedBusId": "bus-15",
+      "assignedRouteId": "route-15",
+      "createdAt": 1768521600000
+    },
+    "student-16": {
+      "name": "Nirav Patel",
+      "email": "student16.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010016",
+      "assignedBusId": "bus-16",
+      "assignedRouteId": "route-16",
+      "createdAt": 1768608000000
+    },
+    "student-17": {
+      "name": "Dhruv Shah",
+      "email": "student17.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010017",
+      "assignedBusId": "bus-17",
+      "assignedRouteId": "route-17",
+      "createdAt": 1768694400000
+    },
+    "student-18": {
+      "name": "Het Mehta",
+      "email": "student18.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010018",
+      "assignedBusId": "bus-18",
+      "assignedRouteId": "route-18",
+      "createdAt": 1768780800000
+    },
+    "student-19": {
+      "name": "Om Joshi",
+      "email": "student19.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010019",
+      "assignedBusId": "bus-19",
+      "assignedRouteId": "route-1",
+      "createdAt": 1768867200000
+    },
+    "student-20": {
+      "name": "Ananya Desai",
+      "email": "student20.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010020",
+      "assignedBusId": "bus-20",
+      "assignedRouteId": "route-2",
+      "createdAt": 1768953600000
+    },
+    "student-21": {
+      "name": "Isha Trivedi",
+      "email": "student21.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010021",
+      "assignedBusId": "bus-01",
+      "assignedRouteId": "route-3",
+      "createdAt": 1769040000000
+    },
+    "student-22": {
+      "name": "Diya Bhatt",
+      "email": "student22.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010022",
+      "assignedBusId": "bus-02",
+      "assignedRouteId": "route-4",
+      "createdAt": 1769126400000
+    },
+    "student-23": {
+      "name": "Kiara Raval",
+      "email": "student23.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010023",
+      "assignedBusId": "bus-03",
+      "assignedRouteId": "route-5",
+      "createdAt": 1769212800000
+    },
+    "student-24": {
+      "name": "Myra Parmar",
+      "email": "student24.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010024",
+      "assignedBusId": "bus-04",
+      "assignedRouteId": "route-6",
+      "createdAt": 1769299200000
+    },
+    "student-25": {
+      "name": "Anika Solanki",
+      "email": "student25.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010025",
+      "assignedBusId": "bus-05",
+      "assignedRouteId": "route-7",
+      "createdAt": 1769385600000
+    },
+    "student-26": {
+      "name": "Riya Chauhan",
+      "email": "student26.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010026",
+      "assignedBusId": "bus-06",
+      "assignedRouteId": "route-8",
+      "createdAt": 1769472000000
+    },
+    "student-27": {
+      "name": "Saanvi Dave",
+      "email": "student27.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010027",
+      "assignedBusId": "bus-07",
+      "assignedRouteId": "route-9",
+      "createdAt": 1769558400000
+    },
+    "student-28": {
+      "name": "Aanya Vyas",
+      "email": "student28.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010028",
+      "assignedBusId": "bus-08",
+      "assignedRouteId": "route-10",
+      "createdAt": 1769644800000
+    },
+    "student-29": {
+      "name": "Navya Pandya",
+      "email": "student29.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010029",
+      "assignedBusId": "bus-09",
+      "assignedRouteId": "route-11",
+      "createdAt": 1769731200000
+    },
+    "student-30": {
+      "name": "Priya Amin",
+      "email": "student30.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010030",
+      "assignedBusId": "bus-10",
+      "assignedRouteId": "route-12",
+      "createdAt": 1769817600000
+    },
+    "student-31": {
+      "name": "Mansi Rana",
+      "email": "student31.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010031",
+      "assignedBusId": "bus-11",
+      "assignedRouteId": "route-13",
+      "createdAt": 1769904000000
+    },
+    "student-32": {
+      "name": "Krisha Patel",
+      "email": "student32.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010032",
+      "assignedBusId": "bus-12",
+      "assignedRouteId": "route-14",
+      "createdAt": 1769990400000
+    },
+    "student-33": {
+      "name": "Jahnvi Shah",
+      "email": "student33.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010033",
+      "assignedBusId": "bus-13",
+      "assignedRouteId": "route-15",
+      "createdAt": 1770076800000
+    },
+    "student-34": {
+      "name": "Nidhi Mehta",
+      "email": "student34.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010034",
+      "assignedBusId": "bus-14",
+      "assignedRouteId": "route-16",
+      "createdAt": 1770163200000
+    },
+    "student-35": {
+      "name": "Pooja Joshi",
+      "email": "student35.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010035",
+      "assignedBusId": "bus-15",
+      "assignedRouteId": "route-17",
+      "createdAt": 1770249600000
+    },
+    "student-36": {
+      "name": "Neha Desai",
+      "email": "student36.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010036",
+      "assignedBusId": "bus-16",
+      "assignedRouteId": "route-18",
+      "createdAt": 1770336000000
+    },
+    "student-37": {
+      "name": "Kavya Trivedi",
+      "email": "student37.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010037",
+      "assignedBusId": "bus-17",
+      "assignedRouteId": "route-1",
+      "createdAt": 1770422400000
+    },
+    "student-38": {
+      "name": "Smit Bhatt",
+      "email": "student38.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010038",
+      "assignedBusId": "bus-18",
+      "assignedRouteId": "route-2",
+      "createdAt": 1770508800000
+    },
+    "student-39": {
+      "name": "Rudra Raval",
+      "email": "student39.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010039",
+      "assignedBusId": "bus-19",
+      "assignedRouteId": "route-3",
+      "createdAt": 1770595200000
+    },
+    "student-40": {
+      "name": "Aarav Parmar",
+      "email": "student40.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010040",
+      "assignedBusId": "bus-20",
+      "assignedRouteId": "route-4",
+      "createdAt": 1770681600000
+    },
+    "student-41": {
+      "name": "Vihaan Solanki",
+      "email": "student41.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010041",
+      "assignedBusId": "bus-01",
+      "assignedRouteId": "route-5",
+      "createdAt": 1770768000000
+    },
+    "student-42": {
+      "name": "Aditya Chauhan",
+      "email": "student42.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010042",
+      "assignedBusId": "bus-02",
+      "assignedRouteId": "route-6",
+      "createdAt": 1770854400000
+    },
+    "student-43": {
+      "name": "Kabir Dave",
+      "email": "student43.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010043",
+      "assignedBusId": "bus-03",
+      "assignedRouteId": "route-7",
+      "createdAt": 1770940800000
+    },
+    "student-44": {
+      "name": "Arjun Vyas",
+      "email": "student44.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010044",
+      "assignedBusId": "bus-04",
+      "assignedRouteId": "route-8",
+      "createdAt": 1771027200000
+    },
+    "student-45": {
+      "name": "Reyansh Pandya",
+      "email": "student45.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010045",
+      "assignedBusId": "bus-05",
+      "assignedRouteId": "route-9",
+      "createdAt": 1771113600000
+    },
+    "student-46": {
+      "name": "Vivaan Amin",
+      "email": "student46.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010046",
+      "assignedBusId": "bus-06",
+      "assignedRouteId": "route-10",
+      "createdAt": 1771200000000
+    },
+    "student-47": {
+      "name": "Shaurya Rana",
+      "email": "student47.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010047",
+      "assignedBusId": "bus-07",
+      "assignedRouteId": "route-11",
+      "createdAt": 1771286400000
+    },
+    "student-48": {
+      "name": "Ishaan Patel",
+      "email": "student48.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010048",
+      "assignedBusId": "bus-08",
+      "assignedRouteId": "route-12",
+      "createdAt": 1771372800000
+    },
+    "student-49": {
+      "name": "Advait Shah",
+      "email": "student49.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010049",
+      "assignedBusId": "bus-09",
+      "assignedRouteId": "route-13",
+      "createdAt": 1771459200000
+    },
+    "student-50": {
+      "name": "Harsh Mehta",
+      "email": "student50.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010050",
+      "assignedBusId": "bus-10",
+      "assignedRouteId": "route-14",
+      "createdAt": 1771545600000
+    },
+    "student-51": {
+      "name": "Parth Joshi",
+      "email": "student51.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010051",
+      "assignedBusId": "bus-11",
+      "assignedRouteId": "route-15",
+      "createdAt": 1771632000000
+    },
+    "student-52": {
+      "name": "Yash Desai",
+      "email": "student52.demo@bustracker.app",
+      "role": "student",
+      "status": "active",
+      "phone": "+91-9800010052",
+      "assignedBusId": "bus-12",
+      "assignedRouteId": "route-16",
+      "createdAt": 1771718400000
+    },
+    "staff-01": {
+      "name": "Vihaan Solanki",
+      "email": "staff01.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010101",
+      "assignedBusId": "",
+      "assignedRouteId": "route-1",
+      "createdAt": 1769990400000
+    },
+    "staff-02": {
+      "name": "Aditya Chauhan",
+      "email": "staff02.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010102",
+      "assignedBusId": "",
+      "assignedRouteId": "route-2",
+      "createdAt": 1770076800000
+    },
+    "staff-03": {
+      "name": "Kabir Dave",
+      "email": "staff03.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010103",
+      "assignedBusId": "",
+      "assignedRouteId": "route-3",
+      "createdAt": 1770163200000
+    },
+    "staff-04": {
+      "name": "Arjun Vyas",
+      "email": "staff04.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010104",
+      "assignedBusId": "",
+      "assignedRouteId": "route-4",
+      "createdAt": 1770249600000
+    },
+    "staff-05": {
+      "name": "Reyansh Pandya",
+      "email": "staff05.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010105",
+      "assignedBusId": "",
+      "assignedRouteId": "route-5",
+      "createdAt": 1770336000000
+    },
+    "staff-06": {
+      "name": "Vivaan Amin",
+      "email": "staff06.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010106",
+      "assignedBusId": "",
+      "assignedRouteId": "route-6",
+      "createdAt": 1770422400000
+    },
+    "staff-07": {
+      "name": "Shaurya Rana",
+      "email": "staff07.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010107",
+      "assignedBusId": "",
+      "assignedRouteId": "route-7",
+      "createdAt": 1770508800000
+    },
+    "staff-08": {
+      "name": "Ishaan Patel",
+      "email": "staff08.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010108",
+      "assignedBusId": "",
+      "assignedRouteId": "route-8",
+      "createdAt": 1770595200000
+    },
+    "staff-09": {
+      "name": "Advait Shah",
+      "email": "staff09.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010109",
+      "assignedBusId": "",
+      "assignedRouteId": "route-9",
+      "createdAt": 1770681600000
+    },
+    "staff-10": {
+      "name": "Harsh Mehta",
+      "email": "staff10.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010110",
+      "assignedBusId": "",
+      "assignedRouteId": "route-10",
+      "createdAt": 1770768000000
+    },
+    "staff-11": {
+      "name": "Parth Joshi",
+      "email": "staff11.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010111",
+      "assignedBusId": "",
+      "assignedRouteId": "route-11",
+      "createdAt": 1770854400000
+    },
+    "staff-12": {
+      "name": "Yash Desai",
+      "email": "staff12.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010112",
+      "assignedBusId": "",
+      "assignedRouteId": "route-12",
+      "createdAt": 1770940800000
+    },
+    "staff-13": {
+      "name": "Meet Trivedi",
+      "email": "staff13.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010113",
+      "assignedBusId": "",
+      "assignedRouteId": "route-13",
+      "createdAt": 1771027200000
+    },
+    "staff-14": {
+      "name": "Jay Bhatt",
+      "email": "staff14.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010114",
+      "assignedBusId": "",
+      "assignedRouteId": "route-14",
+      "createdAt": 1771113600000
+    },
+    "staff-15": {
+      "name": "Karan Raval",
+      "email": "staff15.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010115",
+      "assignedBusId": "",
+      "assignedRouteId": "route-15",
+      "createdAt": 1771200000000
+    },
+    "staff-16": {
+      "name": "Nirav Parmar",
+      "email": "staff16.demo@bustracker.app",
+      "role": "staff",
+      "status": "active",
+      "phone": "+91-9800010116",
+      "assignedBusId": "",
+      "assignedRouteId": "route-16",
+      "createdAt": 1771286400000
+    },
+    "driver-01": {
+      "name": "Amit Patel",
+      "email": "driver01.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010201",
+      "assignedBusId": "bus-01",
+      "assignedRouteId": "route-1",
+      "createdAt": 1772409600000
+    },
+    "driver-02": {
+      "name": "Rajesh Shah",
+      "email": "driver02.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010202",
+      "assignedBusId": "bus-02",
+      "assignedRouteId": "route-2",
+      "createdAt": 1772496000000
+    },
+    "driver-03": {
+      "name": "Vikram Mehta",
+      "email": "driver03.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010203",
+      "assignedBusId": "bus-03",
+      "assignedRouteId": "route-3",
+      "createdAt": 1772582400000
+    },
+    "driver-04": {
+      "name": "Suresh Joshi",
+      "email": "driver04.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010204",
+      "assignedBusId": "bus-04",
+      "assignedRouteId": "route-4",
+      "createdAt": 1772668800000
+    },
+    "driver-05": {
+      "name": "Karan Desai",
+      "email": "driver05.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010205",
+      "assignedBusId": "bus-05",
+      "assignedRouteId": "route-5",
+      "createdAt": 1772755200000
+    },
+    "driver-06": {
+      "name": "Nirav Trivedi",
+      "email": "driver06.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010206",
+      "assignedBusId": "bus-06",
+      "assignedRouteId": "route-6",
+      "createdAt": 1772841600000
+    },
+    "driver-07": {
+      "name": "Meet Bhatt",
+      "email": "driver07.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010207",
+      "assignedBusId": "bus-07",
+      "assignedRouteId": "route-7",
+      "createdAt": 1772928000000
+    },
+    "driver-08": {
+      "name": "Jay Raval",
+      "email": "driver08.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010208",
+      "assignedBusId": "bus-08",
+      "assignedRouteId": "route-8",
+      "createdAt": 1773014400000
+    },
+    "driver-09": {
+      "name": "Parth Parmar",
+      "email": "driver09.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010209",
+      "assignedBusId": "bus-09",
+      "assignedRouteId": "route-9",
+      "createdAt": 1773100800000
+    },
+    "driver-10": {
+      "name": "Yash Solanki",
+      "email": "driver10.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010210",
+      "assignedBusId": "bus-10",
+      "assignedRouteId": "route-10",
+      "createdAt": 1773187200000
+    },
+    "driver-11": {
+      "name": "Het Chauhan",
+      "email": "driver11.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010211",
+      "assignedBusId": "bus-11",
+      "assignedRouteId": "route-11",
+      "createdAt": 1773273600000
+    },
+    "driver-12": {
+      "name": "Om Dave",
+      "email": "driver12.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010212",
+      "assignedBusId": "bus-12",
+      "assignedRouteId": "route-12",
+      "createdAt": 1773360000000
+    },
+    "driver-13": {
+      "name": "Dhruv Vyas",
+      "email": "driver13.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010213",
+      "assignedBusId": "bus-13",
+      "assignedRouteId": "route-13",
+      "createdAt": 1773446400000
+    },
+    "driver-14": {
+      "name": "Rudra Pandya",
+      "email": "driver14.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010214",
+      "assignedBusId": "bus-14",
+      "assignedRouteId": "route-14",
+      "createdAt": 1773532800000
+    },
+    "driver-15": {
+      "name": "Smit Amin",
+      "email": "driver15.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010215",
+      "assignedBusId": "bus-15",
+      "assignedRouteId": "route-15",
+      "createdAt": 1773619200000
+    },
+    "driver-16": {
+      "name": "Arjun Rana",
+      "email": "driver16.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010216",
+      "assignedBusId": "bus-16",
+      "assignedRouteId": "route-16",
+      "createdAt": 1773705600000
+    },
+    "driver-17": {
+      "name": "Kabir Patel",
+      "email": "driver17.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010217",
+      "assignedBusId": "bus-17",
+      "assignedRouteId": "route-17",
+      "createdAt": 1773792000000
+    },
+    "driver-18": {
+      "name": "Ishaan Shah",
+      "email": "driver18.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010218",
+      "assignedBusId": "bus-18",
+      "assignedRouteId": "route-18",
+      "createdAt": 1773878400000
+    },
+    "driver-19": {
+      "name": "Om Joshi",
+      "email": "driver19.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010219",
+      "assignedBusId": "bus-19",
+      "assignedRouteId": "route-1",
+      "createdAt": 1773964800000
+    },
+    "driver-20": {
+      "name": "Ananya Desai",
+      "email": "driver20.demo@bustracker.app",
+      "role": "driver",
+      "status": "active",
+      "phone": "+91-9800010220",
+      "assignedBusId": "bus-20",
+      "assignedRouteId": "route-2",
+      "createdAt": 1774051200000
+    },
+    "driver-21": {
+      "name": "Isha Trivedi",
+      "email": "driver21.demo@bustracker.app",
+      "role": "driver",
+      "status": "standby",
+      "phone": "+91-9800010221",
+      "assignedBusId": "bus-21",
+      "assignedRouteId": "route-3",
+      "createdAt": 1774137600000
+    },
+    "driver-22": {
+      "name": "Diya Bhatt",
+      "email": "driver22.demo@bustracker.app",
+      "role": "driver",
+      "status": "standby",
+      "phone": "+91-9800010222",
+      "assignedBusId": "bus-22",
+      "assignedRouteId": "route-4",
+      "createdAt": 1774224000000
+    },
+    "admin-01": {
+      "name": "Admin One",
+      "email": "admin01.demo@bustracker.app",
+      "role": "admin",
+      "status": "active",
+      "phone": "+91-9800010300",
+      "assignedBusId": "",
+      "assignedRouteId": "",
+      "createdAt": 1775001600000
+    },
+    "admin-02": {
+      "name": "Admin Two",
+      "email": "admin02.demo@bustracker.app",
+      "role": "admin",
+      "status": "active",
+      "phone": "+91-9800010301",
+      "assignedBusId": "",
+      "assignedRouteId": "",
+      "createdAt": 1775088000000
+    },
+    "admin-03": {
+      "name": "Admin Three",
+      "email": "admin03.demo@bustracker.app",
+      "role": "admin",
+      "status": "active",
+      "phone": "+91-9800010302",
+      "assignedBusId": "",
+      "assignedRouteId": "",
+      "createdAt": 1775174400000
+    }
+  },
+  "routes": {
+    "route-1": {
+      "id": "route-1",
+      "routeNumber": "C-01",
+      "routeName": "Alkapuri – Karelibaug",
+      "name": "C-01 Alkapuri – Karelibaug",
+      "origin": "Alkapuri",
+      "destination": "Karelibaug",
+      "source": "Alkapuri",
+      "via": "Fatehgunj, Sayajigunj",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Amit Patel",
+      "driverId": "driver-01",
+      "busId": "GJ-06-AB-1001",
+      "assignedBusId": "bus-01",
+      "totalStops": 5,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Alkapuri Circle",
+          "lat": 22.312131,
+          "lng": 73.1723,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Alkapuri",
+          "lat": 22.32,
+          "lng": 73.179992,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Fatehgunj",
+          "lat": 22.33071,
+          "lng": 73.184481,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Sayajigunj",
+          "lat": 22.32162,
+          "lng": 73.195111,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Karelibaug",
+          "lat": 22.335084,
+          "lng": 73.199413,
+          "order": 4
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Alkapuri Circle",
+          "lat": 22.312131,
+          "lng": 73.1723
+        },
+        {
+          "name": "Alkapuri",
+          "lat": 22.32,
+          "lng": 73.179992
+        },
+        {
+          "name": "Fatehgunj",
+          "lat": 22.33071,
+          "lng": 73.184481
+        },
+        {
+          "name": "Sayajigunj",
+          "lat": 22.32162,
+          "lng": 73.195111
+        },
+        {
+          "name": "Karelibaug",
+          "lat": 22.335084,
+          "lng": 73.199413
+        }
+      ]
+    },
+    "route-2": {
+      "id": "route-2",
+      "routeNumber": "C-02",
+      "routeName": "Vadodara Railway Station – Sama",
+      "name": "C-02 Vadodara Railway Station – Sama",
+      "origin": "Vadodara Railway Station",
+      "destination": "Sama",
+      "source": "Vadodara Railway Station",
+      "via": "Sayajigunj",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Rajesh Shah",
+      "driverId": "driver-02",
+      "busId": "GJ-06-AB-1002",
+      "assignedBusId": "bus-02",
+      "totalStops": 7,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Sayajigunj",
+          "lat": 22.3072,
+          "lng": 73.189,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "MS University Gate",
+          "lat": 22.3204,
+          "lng": 73.1858,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Fatehgunj Cross Roads",
+          "lat": 22.3235,
+          "lng": 73.1865,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Nizampura",
+          "lat": 22.335,
+          "lng": 73.175,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Sama Savli Road",
+          "lat": 22.34,
+          "lng": 73.205,
+          "order": 5
+        },
+        "stop-7": {
+          "id": "stop-7",
+          "name": "Sama Lake Area",
+          "lat": 22.3435,
+          "lng": 73.211,
+          "order": 6
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181
+        },
+        {
+          "name": "Sayajigunj",
+          "lat": 22.3072,
+          "lng": 73.189
+        },
+        {
+          "name": "MS University Gate",
+          "lat": 22.3204,
+          "lng": 73.1858
+        },
+        {
+          "name": "Fatehgunj Cross Roads",
+          "lat": 22.3235,
+          "lng": 73.1865
+        },
+        {
+          "name": "Nizampura",
+          "lat": 22.335,
+          "lng": 73.175
+        },
+        {
+          "name": "Sama Savli Road",
+          "lat": 22.34,
+          "lng": 73.205
+        },
+        {
+          "name": "Sama Lake Area",
+          "lat": 22.3435,
+          "lng": 73.211
+        }
+      ]
+    },
+    "route-3": {
+      "id": "route-3",
+      "routeNumber": "C-03",
+      "routeName": "Vadodara Railway Station – Waghodia Road",
+      "name": "C-03 Vadodara Railway Station – Waghodia Road",
+      "origin": "Vadodara Railway Station",
+      "destination": "Waghodia Road",
+      "source": "Vadodara Railway Station",
+      "via": "Mandvi, Panigate",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Vikram Mehta",
+      "driverId": "driver-03",
+      "busId": "GJ-06-AB-1003",
+      "assignedBusId": "bus-03",
+      "totalStops": 7,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Nyay Mandir",
+          "lat": 22.2975,
+          "lng": 73.1955,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Mandvi",
+          "lat": 22.298,
+          "lng": 73.206,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Panigate",
+          "lat": 22.3,
+          "lng": 73.21,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Bapod Jakat Naka",
+          "lat": 22.304,
+          "lng": 73.218,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Waghodia Road",
+          "lat": 22.305,
+          "lng": 73.226,
+          "order": 5
+        },
+        "stop-7": {
+          "id": "stop-7",
+          "name": "Waghodia Crossing",
+          "lat": 22.3065,
+          "lng": 73.238,
+          "order": 6
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181
+        },
+        {
+          "name": "Nyay Mandir",
+          "lat": 22.2975,
+          "lng": 73.1955
+        },
+        {
+          "name": "Mandvi",
+          "lat": 22.298,
+          "lng": 73.206
+        },
+        {
+          "name": "Panigate",
+          "lat": 22.3,
+          "lng": 73.21
+        },
+        {
+          "name": "Bapod Jakat Naka",
+          "lat": 22.304,
+          "lng": 73.218
+        },
+        {
+          "name": "Waghodia Road",
+          "lat": 22.305,
+          "lng": 73.226
+        },
+        {
+          "name": "Waghodia Crossing",
+          "lat": 22.3065,
+          "lng": 73.238
+        }
+      ]
+    },
+    "route-4": {
+      "id": "route-4",
+      "routeNumber": "C-04",
+      "routeName": "Fatehgunj – Makarpura",
+      "name": "C-04 Fatehgunj – Makarpura",
+      "origin": "Fatehgunj",
+      "destination": "Makarpura",
+      "source": "Fatehgunj",
+      "via": "Station, Lalbaug",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Suresh Joshi",
+      "driverId": "driver-04",
+      "busId": "GJ-06-AB-1004",
+      "assignedBusId": "bus-04",
+      "totalStops": 8,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Fatehgunj",
+          "lat": 22.3235,
+          "lng": 73.1865,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Kamatibaug",
+          "lat": 22.317,
+          "lng": 73.188,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Jail Road",
+          "lat": 22.292,
+          "lng": 73.188,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Lalbaug",
+          "lat": 22.28,
+          "lng": 73.185,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Manjalpur",
+          "lat": 22.2725,
+          "lng": 73.1958,
+          "order": 5
+        },
+        "stop-7": {
+          "id": "stop-7",
+          "name": "Makarpura GIDC",
+          "lat": 22.255,
+          "lng": 73.195,
+          "order": 6
+        },
+        "stop-8": {
+          "id": "stop-8",
+          "name": "Makarpura Depot Area",
+          "lat": 22.248,
+          "lng": 73.198,
+          "order": 7
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Fatehgunj",
+          "lat": 22.3235,
+          "lng": 73.1865
+        },
+        {
+          "name": "Kamatibaug",
+          "lat": 22.317,
+          "lng": 73.188
+        },
+        {
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181
+        },
+        {
+          "name": "Jail Road",
+          "lat": 22.292,
+          "lng": 73.188
+        },
+        {
+          "name": "Lalbaug",
+          "lat": 22.28,
+          "lng": 73.185
+        },
+        {
+          "name": "Manjalpur",
+          "lat": 22.2725,
+          "lng": 73.1958
+        },
+        {
+          "name": "Makarpura GIDC",
+          "lat": 22.255,
+          "lng": 73.195
+        },
+        {
+          "name": "Makarpura Depot Area",
+          "lat": 22.248,
+          "lng": 73.198
+        }
+      ]
+    },
+    "route-5": {
+      "id": "route-5",
+      "routeNumber": "C-05",
+      "routeName": "Akota – Vasna",
+      "name": "C-05 Akota – Vasna",
+      "origin": "Akota",
+      "destination": "Vasna",
+      "source": "Akota",
+      "via": "Old Padra Road",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Karan Desai",
+      "driverId": "driver-05",
+      "busId": "GJ-06-AB-1005",
+      "assignedBusId": "bus-05",
+      "totalStops": 7,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Akota Garden",
+          "lat": 22.293,
+          "lng": 73.168,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Akota",
+          "lat": 22.29,
+          "lng": 73.165,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Old Padra Road",
+          "lat": 22.3,
+          "lng": 73.155,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Ellora Park",
+          "lat": 22.305,
+          "lng": 73.152,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Tandalja",
+          "lat": 22.285,
+          "lng": 73.145,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Vasna",
+          "lat": 22.29,
+          "lng": 73.16,
+          "order": 5
+        },
+        "stop-7": {
+          "id": "stop-7",
+          "name": "Vasna Bhayli Road",
+          "lat": 22.286,
+          "lng": 73.148,
+          "order": 6
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Akota Garden",
+          "lat": 22.293,
+          "lng": 73.168
+        },
+        {
+          "name": "Akota",
+          "lat": 22.29,
+          "lng": 73.165
+        },
+        {
+          "name": "Old Padra Road",
+          "lat": 22.3,
+          "lng": 73.155
+        },
+        {
+          "name": "Ellora Park",
+          "lat": 22.305,
+          "lng": 73.152
+        },
+        {
+          "name": "Tandalja",
+          "lat": 22.285,
+          "lng": 73.145
+        },
+        {
+          "name": "Vasna",
+          "lat": 22.29,
+          "lng": 73.16
+        },
+        {
+          "name": "Vasna Bhayli Road",
+          "lat": 22.286,
+          "lng": 73.148
+        }
+      ]
+    },
+    "route-6": {
+      "id": "route-6",
+      "routeNumber": "C-06",
+      "routeName": "Gotri – Manjalpur",
+      "name": "C-06 Gotri – Manjalpur",
+      "origin": "Gotri",
+      "destination": "Manjalpur",
+      "source": "Gotri",
+      "via": "Vasna",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Nirav Trivedi",
+      "driverId": "driver-06",
+      "busId": "GJ-06-AB-1006",
+      "assignedBusId": "bus-06",
+      "totalStops": 6,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Gotri Road",
+          "lat": 22.2998,
+          "lng": 73.1279,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Sevasi Road Junction",
+          "lat": 22.297,
+          "lng": 73.135,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Vasna",
+          "lat": 22.29,
+          "lng": 73.16,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Akota",
+          "lat": 22.29,
+          "lng": 73.165,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Atladara",
+          "lat": 22.27,
+          "lng": 73.155,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Manjalpur",
+          "lat": 22.2725,
+          "lng": 73.1958,
+          "order": 5
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Gotri Road",
+          "lat": 22.2998,
+          "lng": 73.1279
+        },
+        {
+          "name": "Sevasi Road Junction",
+          "lat": 22.297,
+          "lng": 73.135
+        },
+        {
+          "name": "Vasna",
+          "lat": 22.29,
+          "lng": 73.16
+        },
+        {
+          "name": "Akota",
+          "lat": 22.29,
+          "lng": 73.165
+        },
+        {
+          "name": "Atladara",
+          "lat": 22.27,
+          "lng": 73.155
+        },
+        {
+          "name": "Manjalpur",
+          "lat": 22.2725,
+          "lng": 73.1958
+        }
+      ]
+    },
+    "route-7": {
+      "id": "route-7",
+      "routeNumber": "C-07",
+      "routeName": "Harni – Nizampura",
+      "name": "C-07 Harni – Nizampura",
+      "origin": "Harni",
+      "destination": "Nizampura",
+      "source": "Harni",
+      "via": "Sama",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Meet Bhatt",
+      "driverId": "driver-07",
+      "busId": "GJ-06-AB-1007",
+      "assignedBusId": "bus-07",
+      "totalStops": 6,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Harni Warasia Ring Road",
+          "lat": 22.328,
+          "lng": 73.236,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Harni",
+          "lat": 22.33,
+          "lng": 73.23,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Sama",
+          "lat": 22.34,
+          "lng": 73.205,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Karelibaug",
+          "lat": 22.328,
+          "lng": 73.2,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Nizampura",
+          "lat": 22.335,
+          "lng": 73.175,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Chhani Jakat Naka",
+          "lat": 22.348,
+          "lng": 73.168,
+          "order": 5
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Harni Warasia Ring Road",
+          "lat": 22.328,
+          "lng": 73.236
+        },
+        {
+          "name": "Harni",
+          "lat": 22.33,
+          "lng": 73.23
+        },
+        {
+          "name": "Sama",
+          "lat": 22.34,
+          "lng": 73.205
+        },
+        {
+          "name": "Karelibaug",
+          "lat": 22.328,
+          "lng": 73.2
+        },
+        {
+          "name": "Nizampura",
+          "lat": 22.335,
+          "lng": 73.175
+        },
+        {
+          "name": "Chhani Jakat Naka",
+          "lat": 22.348,
+          "lng": 73.168
+        }
+      ]
+    },
+    "route-8": {
+      "id": "route-8",
+      "routeNumber": "C-08",
+      "routeName": "Chhani – Vadodara Railway Station",
+      "name": "C-08 Chhani – Vadodara Railway Station",
+      "origin": "Chhani",
+      "destination": "Vadodara Railway Station",
+      "source": "Chhani",
+      "via": "Nizampura, Fatehgunj",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Jay Raval",
+      "driverId": "driver-08",
+      "busId": "GJ-06-AB-1008",
+      "assignedBusId": "bus-08",
+      "totalStops": 6,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Chhani",
+          "lat": 22.355,
+          "lng": 73.165,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Sama Savli Road Junction",
+          "lat": 22.345,
+          "lng": 73.172,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Nizampura",
+          "lat": 22.335,
+          "lng": 73.175,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Fatehgunj",
+          "lat": 22.3235,
+          "lng": 73.1865,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Sayajigunj",
+          "lat": 22.3072,
+          "lng": 73.189,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181,
+          "order": 5
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Chhani",
+          "lat": 22.355,
+          "lng": 73.165
+        },
+        {
+          "name": "Sama Savli Road Junction",
+          "lat": 22.345,
+          "lng": 73.172
+        },
+        {
+          "name": "Nizampura",
+          "lat": 22.335,
+          "lng": 73.175
+        },
+        {
+          "name": "Fatehgunj",
+          "lat": 22.3235,
+          "lng": 73.1865
+        },
+        {
+          "name": "Sayajigunj",
+          "lat": 22.3072,
+          "lng": 73.189
+        },
+        {
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181
+        }
+      ]
+    },
+    "route-9": {
+      "id": "route-9",
+      "routeNumber": "C-09",
+      "routeName": "Danteshwar – Vadodara Railway Station",
+      "name": "C-09 Danteshwar – Vadodara Railway Station",
+      "origin": "Danteshwar",
+      "destination": "Vadodara Railway Station",
+      "source": "Danteshwar",
+      "via": "Panigate",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Parth Parmar",
+      "driverId": "driver-09",
+      "busId": "GJ-06-AB-1009",
+      "assignedBusId": "bus-09",
+      "totalStops": 6,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Danteshwar",
+          "lat": 22.285,
+          "lng": 73.215,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Makarpura Road Crossing",
+          "lat": 22.29,
+          "lng": 73.208,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Panigate",
+          "lat": 22.3,
+          "lng": 73.21,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Mandvi",
+          "lat": 22.298,
+          "lng": 73.206,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Nyay Mandir",
+          "lat": 22.2975,
+          "lng": 73.1955,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181,
+          "order": 5
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Danteshwar",
+          "lat": 22.285,
+          "lng": 73.215
+        },
+        {
+          "name": "Makarpura Road Crossing",
+          "lat": 22.29,
+          "lng": 73.208
+        },
+        {
+          "name": "Panigate",
+          "lat": 22.3,
+          "lng": 73.21
+        },
+        {
+          "name": "Mandvi",
+          "lat": 22.298,
+          "lng": 73.206
+        },
+        {
+          "name": "Nyay Mandir",
+          "lat": 22.2975,
+          "lng": 73.1955
+        },
+        {
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181
+        }
+      ]
+    },
+    "route-10": {
+      "id": "route-10",
+      "routeNumber": "C-10",
+      "routeName": "Bhayli – Alkapuri",
+      "name": "C-10 Bhayli – Alkapuri",
+      "origin": "Bhayli",
+      "destination": "Alkapuri",
+      "source": "Bhayli",
+      "via": "Gotri",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Yash Solanki",
+      "driverId": "driver-10",
+      "busId": "GJ-06-AB-1010",
+      "assignedBusId": "bus-10",
+      "totalStops": 6,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Bhayli",
+          "lat": 22.28,
+          "lng": 73.11,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Bhayli Sevasi Road",
+          "lat": 22.288,
+          "lng": 73.118,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Gotri",
+          "lat": 22.2998,
+          "lng": 73.1279,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Race Course",
+          "lat": 22.31,
+          "lng": 73.16,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Alkapuri",
+          "lat": 22.314,
+          "lng": 73.168,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "RC Dutt Road",
+          "lat": 22.312,
+          "lng": 73.173,
+          "order": 5
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Bhayli",
+          "lat": 22.28,
+          "lng": 73.11
+        },
+        {
+          "name": "Bhayli Sevasi Road",
+          "lat": 22.288,
+          "lng": 73.118
+        },
+        {
+          "name": "Gotri",
+          "lat": 22.2998,
+          "lng": 73.1279
+        },
+        {
+          "name": "Race Course",
+          "lat": 22.31,
+          "lng": 73.16
+        },
+        {
+          "name": "Alkapuri",
+          "lat": 22.314,
+          "lng": 73.168
+        },
+        {
+          "name": "RC Dutt Road",
+          "lat": 22.312,
+          "lng": 73.173
+        }
+      ]
+    },
+    "route-11": {
+      "id": "route-11",
+      "routeNumber": "C-11",
+      "routeName": "Sindhrot – Race Course",
+      "name": "C-11 Sindhrot – Race Course",
+      "origin": "Sindhrot",
+      "destination": "Race Course",
+      "source": "Sindhrot",
+      "via": "Gotri",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Het Chauhan",
+      "driverId": "driver-11",
+      "busId": "GJ-06-AB-1011",
+      "assignedBusId": "bus-11",
+      "totalStops": 6,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Sindhrot",
+          "lat": 22.32,
+          "lng": 73.09,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Sindhrot Road",
+          "lat": 22.315,
+          "lng": 73.105,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Gotri",
+          "lat": 22.2998,
+          "lng": 73.1279,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Gotri Sevasi Junction",
+          "lat": 22.302,
+          "lng": 73.14,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Vasna-Gotri Road",
+          "lat": 22.3,
+          "lng": 73.148,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Race Course",
+          "lat": 22.31,
+          "lng": 73.16,
+          "order": 5
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Sindhrot",
+          "lat": 22.32,
+          "lng": 73.09
+        },
+        {
+          "name": "Sindhrot Road",
+          "lat": 22.315,
+          "lng": 73.105
+        },
+        {
+          "name": "Gotri",
+          "lat": 22.2998,
+          "lng": 73.1279
+        },
+        {
+          "name": "Gotri Sevasi Junction",
+          "lat": 22.302,
+          "lng": 73.14
+        },
+        {
+          "name": "Vasna-Gotri Road",
+          "lat": 22.3,
+          "lng": 73.148
+        },
+        {
+          "name": "Race Course",
+          "lat": 22.31,
+          "lng": 73.16
+        }
+      ]
+    },
+    "route-12": {
+      "id": "route-12",
+      "routeNumber": "C-12",
+      "routeName": "Ranoli – Fatehgunj",
+      "name": "C-12 Ranoli – Fatehgunj",
+      "origin": "Ranoli",
+      "destination": "Fatehgunj",
+      "source": "Ranoli",
+      "via": "Chhani",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Om Dave",
+      "driverId": "driver-12",
+      "busId": "GJ-06-AB-1012",
+      "assignedBusId": "bus-12",
+      "totalStops": 6,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Ranoli",
+          "lat": 22.38,
+          "lng": 73.13,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Ranoli GIDC Approach",
+          "lat": 22.372,
+          "lng": 73.142,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Chhani",
+          "lat": 22.355,
+          "lng": 73.165,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Nizampura",
+          "lat": 22.335,
+          "lng": 73.175,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Sama",
+          "lat": 22.34,
+          "lng": 73.205,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Fatehgunj",
+          "lat": 22.3235,
+          "lng": 73.1865,
+          "order": 5
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Ranoli",
+          "lat": 22.38,
+          "lng": 73.13
+        },
+        {
+          "name": "Ranoli GIDC Approach",
+          "lat": 22.372,
+          "lng": 73.142
+        },
+        {
+          "name": "Chhani",
+          "lat": 22.355,
+          "lng": 73.165
+        },
+        {
+          "name": "Nizampura",
+          "lat": 22.335,
+          "lng": 73.175
+        },
+        {
+          "name": "Sama",
+          "lat": 22.34,
+          "lng": 73.205
+        },
+        {
+          "name": "Fatehgunj",
+          "lat": 22.3235,
+          "lng": 73.1865
+        }
+      ]
+    },
+    "route-13": {
+      "id": "route-13",
+      "routeNumber": "C-13",
+      "routeName": "Nandesari – Vadodara Railway Station",
+      "name": "C-13 Nandesari – Vadodara Railway Station",
+      "origin": "Nandesari",
+      "destination": "Vadodara Railway Station",
+      "source": "Nandesari",
+      "via": "Ranoli, Chhani",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Dhruv Vyas",
+      "driverId": "driver-13",
+      "busId": "GJ-06-AB-1013",
+      "assignedBusId": "bus-13",
+      "totalStops": 7,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Nandesari",
+          "lat": 22.41,
+          "lng": 73.1,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Nandesari GIDC",
+          "lat": 22.402,
+          "lng": 73.108,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Ranoli",
+          "lat": 22.38,
+          "lng": 73.13,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Chhani",
+          "lat": 22.355,
+          "lng": 73.165,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Nizampura",
+          "lat": 22.335,
+          "lng": 73.175,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Fatehgunj",
+          "lat": 22.3235,
+          "lng": 73.1865,
+          "order": 5
+        },
+        "stop-7": {
+          "id": "stop-7",
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181,
+          "order": 6
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Nandesari",
+          "lat": 22.41,
+          "lng": 73.1
+        },
+        {
+          "name": "Nandesari GIDC",
+          "lat": 22.402,
+          "lng": 73.108
+        },
+        {
+          "name": "Ranoli",
+          "lat": 22.38,
+          "lng": 73.13
+        },
+        {
+          "name": "Chhani",
+          "lat": 22.355,
+          "lng": 73.165
+        },
+        {
+          "name": "Nizampura",
+          "lat": 22.335,
+          "lng": 73.175
+        },
+        {
+          "name": "Fatehgunj",
+          "lat": 22.3235,
+          "lng": 73.1865
+        },
+        {
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181
+        }
+      ]
+    },
+    "route-14": {
+      "id": "route-14",
+      "routeNumber": "C-14",
+      "routeName": "Savli – Manjusar GIDC",
+      "name": "C-14 Savli – Manjusar GIDC",
+      "origin": "Savli",
+      "destination": "Manjusar GIDC",
+      "source": "Savli",
+      "via": "Savli-Manjusar industrial belt",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Rudra Pandya",
+      "driverId": "driver-14",
+      "busId": "GJ-06-AB-1014",
+      "assignedBusId": "bus-14",
+      "totalStops": 6,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Savli",
+          "lat": 22.56,
+          "lng": 73.22,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Savli Market",
+          "lat": 22.548,
+          "lng": 73.228,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Manjusar Approach",
+          "lat": 22.47,
+          "lng": 73.24,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Manjusar GIDC",
+          "lat": 22.43,
+          "lng": 73.25,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Manjusar Industrial Gate",
+          "lat": 22.425,
+          "lng": 73.255,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Sama Savli Road North",
+          "lat": 22.38,
+          "lng": 73.23,
+          "order": 5
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Savli",
+          "lat": 22.56,
+          "lng": 73.22
+        },
+        {
+          "name": "Savli Market",
+          "lat": 22.548,
+          "lng": 73.228
+        },
+        {
+          "name": "Manjusar Approach",
+          "lat": 22.47,
+          "lng": 73.24
+        },
+        {
+          "name": "Manjusar GIDC",
+          "lat": 22.43,
+          "lng": 73.25
+        },
+        {
+          "name": "Manjusar Industrial Gate",
+          "lat": 22.425,
+          "lng": 73.255
+        },
+        {
+          "name": "Sama Savli Road North",
+          "lat": 22.38,
+          "lng": 73.23
+        }
+      ]
+    },
+    "route-15": {
+      "id": "route-15",
+      "routeNumber": "C-15",
+      "routeName": "Ajwa – Vadodara Railway Station",
+      "name": "C-15 Ajwa – Vadodara Railway Station",
+      "origin": "Ajwa",
+      "destination": "Vadodara Railway Station",
+      "source": "Ajwa",
+      "via": "Harni",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Smit Amin",
+      "driverId": "driver-15",
+      "busId": "GJ-06-AB-1015",
+      "assignedBusId": "bus-15",
+      "totalStops": 7,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Ajwa",
+          "lat": 22.36,
+          "lng": 73.36,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Ajwa Road",
+          "lat": 22.348,
+          "lng": 73.32,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Harni",
+          "lat": 22.33,
+          "lng": 73.23,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Sama",
+          "lat": 22.34,
+          "lng": 73.205,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Karelibaug",
+          "lat": 22.328,
+          "lng": 73.2,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Sayajigunj",
+          "lat": 22.3072,
+          "lng": 73.189,
+          "order": 5
+        },
+        "stop-7": {
+          "id": "stop-7",
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181,
+          "order": 6
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Ajwa",
+          "lat": 22.36,
+          "lng": 73.36
+        },
+        {
+          "name": "Ajwa Road",
+          "lat": 22.348,
+          "lng": 73.32
+        },
+        {
+          "name": "Harni",
+          "lat": 22.33,
+          "lng": 73.23
+        },
+        {
+          "name": "Sama",
+          "lat": 22.34,
+          "lng": 73.205
+        },
+        {
+          "name": "Karelibaug",
+          "lat": 22.328,
+          "lng": 73.2
+        },
+        {
+          "name": "Sayajigunj",
+          "lat": 22.3072,
+          "lng": 73.189
+        },
+        {
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181
+        }
+      ]
+    },
+    "route-16": {
+      "id": "route-16",
+      "routeNumber": "C-16",
+      "routeName": "Padra – Vadodara Railway Station",
+      "name": "C-16 Padra – Vadodara Railway Station",
+      "origin": "Padra",
+      "destination": "Vadodara Railway Station",
+      "source": "Padra",
+      "via": "Atladara",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Arjun Rana",
+      "driverId": "driver-16",
+      "busId": "GJ-06-AB-1016",
+      "assignedBusId": "bus-16",
+      "totalStops": 7,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Padra",
+          "lat": 22.24,
+          "lng": 73.085,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Padra Bypass",
+          "lat": 22.248,
+          "lng": 73.11,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Atladara",
+          "lat": 22.27,
+          "lng": 73.155,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Vasna",
+          "lat": 22.29,
+          "lng": 73.16,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Akota",
+          "lat": 22.29,
+          "lng": 73.165,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Alkapuri",
+          "lat": 22.314,
+          "lng": 73.168,
+          "order": 5
+        },
+        "stop-7": {
+          "id": "stop-7",
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181,
+          "order": 6
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Padra",
+          "lat": 22.24,
+          "lng": 73.085
+        },
+        {
+          "name": "Padra Bypass",
+          "lat": 22.248,
+          "lng": 73.11
+        },
+        {
+          "name": "Atladara",
+          "lat": 22.27,
+          "lng": 73.155
+        },
+        {
+          "name": "Vasna",
+          "lat": 22.29,
+          "lng": 73.16
+        },
+        {
+          "name": "Akota",
+          "lat": 22.29,
+          "lng": 73.165
+        },
+        {
+          "name": "Alkapuri",
+          "lat": 22.314,
+          "lng": 73.168
+        },
+        {
+          "name": "Vadodara Railway Station",
+          "lat": 22.3107,
+          "lng": 73.181
+        }
+      ]
+    },
+    "route-17": {
+      "id": "route-17",
+      "routeNumber": "C-17",
+      "routeName": "Por GIDC – Manjalpur",
+      "name": "C-17 Por GIDC – Manjalpur",
+      "origin": "Por GIDC",
+      "destination": "Manjalpur",
+      "source": "Por GIDC",
+      "via": "Makarpura",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Kabir Patel",
+      "driverId": "driver-17",
+      "busId": "GJ-06-AB-1017",
+      "assignedBusId": "bus-17",
+      "totalStops": 6,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Por GIDC",
+          "lat": 22.23,
+          "lng": 73.16,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Por Industrial Area",
+          "lat": 22.236,
+          "lng": 73.17,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Makarpura GIDC",
+          "lat": 22.255,
+          "lng": 73.195,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Makarpura",
+          "lat": 22.25,
+          "lng": 73.195,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Manjalpur",
+          "lat": 22.2725,
+          "lng": 73.1958,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Lalbaug",
+          "lat": 22.28,
+          "lng": 73.185,
+          "order": 5
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Por GIDC",
+          "lat": 22.23,
+          "lng": 73.16
+        },
+        {
+          "name": "Por Industrial Area",
+          "lat": 22.236,
+          "lng": 73.17
+        },
+        {
+          "name": "Makarpura GIDC",
+          "lat": 22.255,
+          "lng": 73.195
+        },
+        {
+          "name": "Makarpura",
+          "lat": 22.25,
+          "lng": 73.195
+        },
+        {
+          "name": "Manjalpur",
+          "lat": 22.2725,
+          "lng": 73.1958
+        },
+        {
+          "name": "Lalbaug",
+          "lat": 22.28,
+          "lng": 73.185
+        }
+      ]
+    },
+    "route-18": {
+      "id": "route-18",
+      "routeNumber": "C-18",
+      "routeName": "Karelibaug – Waghodia",
+      "name": "C-18 Karelibaug – Waghodia",
+      "origin": "Karelibaug",
+      "destination": "Waghodia",
+      "source": "Karelibaug",
+      "via": "Harni",
+      "status": "active",
+      "disclaimer": "Demo city corridors using real Vadodara area names. Not official VMC/VSCDL schedules.",
+      "driver": "Ishaan Shah",
+      "driverId": "driver-18",
+      "busId": "GJ-06-AB-1018",
+      "assignedBusId": "bus-18",
+      "totalStops": 6,
+      "stops": {
+        "stop-1": {
+          "id": "stop-1",
+          "name": "Karelibaug",
+          "lat": 22.328,
+          "lng": 73.2,
+          "order": 0
+        },
+        "stop-2": {
+          "id": "stop-2",
+          "name": "Sama",
+          "lat": 22.34,
+          "lng": 73.205,
+          "order": 1
+        },
+        "stop-3": {
+          "id": "stop-3",
+          "name": "Harni",
+          "lat": 22.33,
+          "lng": 73.23,
+          "order": 2
+        },
+        "stop-4": {
+          "id": "stop-4",
+          "name": "Waghodia Road",
+          "lat": 22.305,
+          "lng": 73.226,
+          "order": 3
+        },
+        "stop-5": {
+          "id": "stop-5",
+          "name": "Waghodia",
+          "lat": 22.3,
+          "lng": 73.25,
+          "order": 4
+        },
+        "stop-6": {
+          "id": "stop-6",
+          "name": "Waghodia Industrial Approach",
+          "lat": 22.298,
+          "lng": 73.265,
+          "order": 5
+        }
+      },
+      "landmarks": [
+        {
+          "name": "Karelibaug",
+          "lat": 22.328,
+          "lng": 73.2
+        },
+        {
+          "name": "Sama",
+          "lat": 22.34,
+          "lng": 73.205
+        },
+        {
+          "name": "Harni",
+          "lat": 22.33,
+          "lng": 73.23
+        },
+        {
+          "name": "Waghodia Road",
+          "lat": 22.305,
+          "lng": 73.226
+        },
+        {
+          "name": "Waghodia",
+          "lat": 22.3,
+          "lng": 73.25
+        },
+        {
+          "name": "Waghodia Industrial Approach",
+          "lat": 22.298,
+          "lng": 73.265
+        }
+      ]
+    }
+  },
+  "buses": {
+    "bus-01": {
+      "id": "bus-01",
+      "busNumber": "GJ-06-AB-1001",
+      "registrationNumber": "GJ06AB1001",
+      "routeId": "route-1",
+      "driverId": "driver-01",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-02": {
+      "id": "bus-02",
+      "busNumber": "GJ-06-AB-1002",
+      "registrationNumber": "GJ06AB1002",
+      "routeId": "route-2",
+      "driverId": "driver-02",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-03": {
+      "id": "bus-03",
+      "busNumber": "GJ-06-AB-1003",
+      "registrationNumber": "GJ06AB1003",
+      "routeId": "route-3",
+      "driverId": "driver-03",
+      "status": "active",
+      "capacity": 50
+    },
+    "bus-04": {
+      "id": "bus-04",
+      "busNumber": "GJ-06-AB-1004",
+      "registrationNumber": "GJ06AB1004",
+      "routeId": "route-4",
+      "driverId": "driver-04",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-05": {
+      "id": "bus-05",
+      "busNumber": "GJ-06-AB-1005",
+      "registrationNumber": "GJ06AB1005",
+      "routeId": "route-5",
+      "driverId": "driver-05",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-06": {
+      "id": "bus-06",
+      "busNumber": "GJ-06-AB-1006",
+      "registrationNumber": "GJ06AB1006",
+      "routeId": "route-6",
+      "driverId": "driver-06",
+      "status": "active",
+      "capacity": 50
+    },
+    "bus-07": {
+      "id": "bus-07",
+      "busNumber": "GJ-06-AB-1007",
+      "registrationNumber": "GJ06AB1007",
+      "routeId": "route-7",
+      "driverId": "driver-07",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-08": {
+      "id": "bus-08",
+      "busNumber": "GJ-06-AB-1008",
+      "registrationNumber": "GJ06AB1008",
+      "routeId": "route-8",
+      "driverId": "driver-08",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-09": {
+      "id": "bus-09",
+      "busNumber": "GJ-06-AB-1009",
+      "registrationNumber": "GJ06AB1009",
+      "routeId": "route-9",
+      "driverId": "driver-09",
+      "status": "active",
+      "capacity": 50
+    },
+    "bus-10": {
+      "id": "bus-10",
+      "busNumber": "GJ-06-AB-1010",
+      "registrationNumber": "GJ06AB1010",
+      "routeId": "route-10",
+      "driverId": "driver-10",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-11": {
+      "id": "bus-11",
+      "busNumber": "GJ-06-AB-1011",
+      "registrationNumber": "GJ06AB1011",
+      "routeId": "route-11",
+      "driverId": "driver-11",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-12": {
+      "id": "bus-12",
+      "busNumber": "GJ-06-AB-1012",
+      "registrationNumber": "GJ06AB1012",
+      "routeId": "route-12",
+      "driverId": "driver-12",
+      "status": "active",
+      "capacity": 50
+    },
+    "bus-13": {
+      "id": "bus-13",
+      "busNumber": "GJ-06-AB-1013",
+      "registrationNumber": "GJ06AB1013",
+      "routeId": "route-13",
+      "driverId": "driver-13",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-14": {
+      "id": "bus-14",
+      "busNumber": "GJ-06-AB-1014",
+      "registrationNumber": "GJ06AB1014",
+      "routeId": "route-14",
+      "driverId": "driver-14",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-15": {
+      "id": "bus-15",
+      "busNumber": "GJ-06-AB-1015",
+      "registrationNumber": "GJ06AB1015",
+      "routeId": "route-15",
+      "driverId": "driver-15",
+      "status": "active",
+      "capacity": 50
+    },
+    "bus-16": {
+      "id": "bus-16",
+      "busNumber": "GJ-06-AB-1016",
+      "registrationNumber": "GJ06AB1016",
+      "routeId": "route-16",
+      "driverId": "driver-16",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-17": {
+      "id": "bus-17",
+      "busNumber": "GJ-06-AB-1017",
+      "registrationNumber": "GJ06AB1017",
+      "routeId": "route-17",
+      "driverId": "driver-17",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-18": {
+      "id": "bus-18",
+      "busNumber": "GJ-06-AB-1018",
+      "registrationNumber": "GJ06AB1018",
+      "routeId": "route-18",
+      "driverId": "driver-18",
+      "status": "active",
+      "capacity": 50
+    },
+    "bus-19": {
+      "id": "bus-19",
+      "busNumber": "GJ-06-AB-1019",
+      "registrationNumber": "GJ06AB1019",
+      "routeId": "route-1",
+      "driverId": "driver-19",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-20": {
+      "id": "bus-20",
+      "busNumber": "GJ-06-AB-1020",
+      "registrationNumber": "GJ06AB1020",
+      "routeId": "route-2",
+      "driverId": "driver-20",
+      "status": "active",
+      "capacity": 42
+    },
+    "bus-21": {
+      "id": "bus-21",
+      "busNumber": "GJ-06-AB-1021",
+      "registrationNumber": "GJ06AB1021",
+      "routeId": "route-3",
+      "driverId": "driver-21",
+      "status": "idle",
+      "capacity": 50
+    },
+    "bus-22": {
+      "id": "bus-22",
+      "busNumber": "GJ-06-AB-1022",
+      "registrationNumber": "GJ06AB1022",
+      "routeId": "route-4",
+      "driverId": "driver-22",
+      "status": "idle",
+      "capacity": 42
+    },
+    "bus-23": {
+      "id": "bus-23",
+      "busNumber": "GJ-06-AB-1023",
+      "registrationNumber": "GJ06AB1023",
+      "routeId": "route-5",
+      "driverId": "driver-01",
+      "status": "idle",
+      "capacity": 42
+    },
+    "bus-24": {
+      "id": "bus-24",
+      "busNumber": "GJ-06-AB-1024",
+      "registrationNumber": "GJ06AB1024",
+      "routeId": "route-6",
+      "driverId": "driver-02",
+      "status": "idle",
+      "capacity": 50
+    },
+    "bus-25": {
+      "id": "bus-25",
+      "busNumber": "GJ-06-AB-1025",
+      "registrationNumber": "GJ06AB1025",
+      "routeId": "route-7",
+      "driverId": "driver-03",
+      "status": "idle",
+      "capacity": 42
+    },
+    "bus-26": {
+      "id": "bus-26",
+      "busNumber": "GJ-06-AB-1026",
+      "registrationNumber": "GJ06AB1026",
+      "routeId": "route-8",
+      "driverId": "driver-04",
+      "status": "idle",
+      "capacity": 42
+    },
+    "bus-27": {
+      "id": "bus-27",
+      "busNumber": "GJ-06-AB-1027",
+      "registrationNumber": "GJ06AB1027",
+      "routeId": "route-9",
+      "driverId": "driver-05",
+      "status": "idle",
+      "capacity": 50
+    },
+    "bus-28": {
+      "id": "bus-28",
+      "busNumber": "GJ-06-AB-1028",
+      "registrationNumber": "GJ06AB1028",
+      "routeId": "route-10",
+      "driverId": "driver-06",
+      "status": "idle",
+      "capacity": 42
+    },
+    "bus-29": {
+      "id": "bus-29",
+      "busNumber": "GJ-06-AB-1029",
+      "registrationNumber": "GJ06AB1029",
+      "routeId": "route-11",
+      "driverId": "driver-07",
+      "status": "idle",
+      "capacity": 42
+    },
+    "bus-30": {
+      "id": "bus-30",
+      "busNumber": "GJ-06-AB-1030",
+      "registrationNumber": "GJ06AB1030",
+      "routeId": "route-12",
+      "driverId": "driver-08",
+      "status": "idle",
+      "capacity": 50
+    },
+    "bus-31": {
+      "id": "bus-31",
+      "busNumber": "GJ-06-AB-1031",
+      "registrationNumber": "GJ06AB1031",
+      "routeId": "route-13",
+      "driverId": "driver-09",
+      "status": "idle",
+      "capacity": 42
+    },
+    "bus-32": {
+      "id": "bus-32",
+      "busNumber": "GJ-06-AB-1032",
+      "registrationNumber": "GJ06AB1032",
+      "routeId": "route-14",
+      "driverId": "driver-10",
+      "status": "idle",
+      "capacity": 42
+    },
+    "bus-33": {
+      "id": "bus-33",
+      "busNumber": "GJ-06-AB-1033",
+      "registrationNumber": "GJ06AB1033",
+      "routeId": "route-15",
+      "driverId": "driver-11",
+      "status": "idle",
+      "capacity": 50
+    },
+    "bus-34": {
+      "id": "bus-34",
+      "busNumber": "GJ-06-AB-1034",
+      "registrationNumber": "GJ06AB1034",
+      "routeId": "route-16",
+      "driverId": "driver-12",
+      "status": "idle",
+      "capacity": 42
+    },
+    "bus-35": {
+      "id": "bus-35",
+      "busNumber": "GJ-06-AB-1035",
+      "registrationNumber": "GJ06AB1035",
+      "routeId": "route-17",
+      "driverId": "driver-13",
+      "status": "idle",
+      "capacity": 42
+    },
+    "bus-36": {
+      "id": "bus-36",
+      "busNumber": "GJ-06-AB-1036",
+      "registrationNumber": "GJ06AB1036",
+      "routeId": "route-18",
+      "driverId": "driver-14",
+      "status": "idle",
+      "capacity": 50
+    },
+    "bus-37": {
+      "id": "bus-37",
+      "busNumber": "GJ-06-AB-1037",
+      "registrationNumber": "GJ06AB1037",
+      "routeId": "route-1",
+      "driverId": "driver-15",
+      "status": "idle",
+      "capacity": 42
+    },
+    "bus-38": {
+      "id": "bus-38",
+      "busNumber": "GJ-06-AB-1038",
+      "registrationNumber": "GJ06AB1038",
+      "routeId": "route-2",
+      "driverId": "driver-16",
+      "status": "idle",
+      "capacity": 42
+    },
+    "bus-39": {
+      "id": "bus-39",
+      "busNumber": "GJ-06-AB-1039",
+      "registrationNumber": "GJ06AB1039",
+      "routeId": "route-3",
+      "driverId": "driver-17",
+      "status": "idle",
+      "capacity": 50
+    },
+    "bus-40": {
+      "id": "bus-40",
+      "busNumber": "GJ-06-AB-1040",
+      "registrationNumber": "GJ06AB1040",
+      "routeId": "route-4",
+      "driverId": "driver-18",
+      "status": "idle",
+      "capacity": 42
+    },
+    "bus-41": {
+      "id": "bus-41",
+      "busNumber": "GJ-06-AB-1041",
+      "registrationNumber": "GJ06AB1041",
+      "routeId": "route-5",
+      "driverId": "driver-19",
+      "status": "maintenance",
+      "capacity": 42
+    },
+    "bus-42": {
+      "id": "bus-42",
+      "busNumber": "GJ-06-AB-1042",
+      "registrationNumber": "GJ06AB1042",
+      "routeId": "route-6",
+      "driverId": "driver-20",
+      "status": "maintenance",
+      "capacity": 50
+    },
+    "bus-43": {
+      "id": "bus-43",
+      "busNumber": "GJ-06-AB-1043",
+      "registrationNumber": "GJ06AB1043",
+      "routeId": "route-7",
+      "driverId": "driver-21",
+      "status": "maintenance",
+      "capacity": 42
+    },
+    "bus-44": {
+      "id": "bus-44",
+      "busNumber": "GJ-06-AB-1044",
+      "registrationNumber": "GJ06AB1044",
+      "routeId": "route-8",
+      "driverId": "driver-22",
+      "status": "maintenance",
+      "capacity": 42
+    },
+    "bus-45": {
+      "id": "bus-45",
+      "busNumber": "GJ-06-AB-1045",
+      "registrationNumber": "GJ06AB1045",
+      "routeId": "route-9",
+      "driverId": "driver-01",
+      "status": "maintenance",
+      "capacity": 50
+    }
+  },
+  "drivers": {
+    "driver-01": {
+      "id": "driver-01",
+      "name": "Amit Patel",
+      "email": "driver01.demo@bustracker.app",
+      "phone": "+91-9800010201",
+      "assignedBusId": "bus-01",
+      "assignedRouteId": "route-1",
+      "status": "active"
+    },
+    "driver-02": {
+      "id": "driver-02",
+      "name": "Rajesh Shah",
+      "email": "driver02.demo@bustracker.app",
+      "phone": "+91-9800010202",
+      "assignedBusId": "bus-02",
+      "assignedRouteId": "route-2",
+      "status": "active"
+    },
+    "driver-03": {
+      "id": "driver-03",
+      "name": "Vikram Mehta",
+      "email": "driver03.demo@bustracker.app",
+      "phone": "+91-9800010203",
+      "assignedBusId": "bus-03",
+      "assignedRouteId": "route-3",
+      "status": "active"
+    },
+    "driver-04": {
+      "id": "driver-04",
+      "name": "Suresh Joshi",
+      "email": "driver04.demo@bustracker.app",
+      "phone": "+91-9800010204",
+      "assignedBusId": "bus-04",
+      "assignedRouteId": "route-4",
+      "status": "active"
+    },
+    "driver-05": {
+      "id": "driver-05",
+      "name": "Karan Desai",
+      "email": "driver05.demo@bustracker.app",
+      "phone": "+91-9800010205",
+      "assignedBusId": "bus-05",
+      "assignedRouteId": "route-5",
+      "status": "active"
+    },
+    "driver-06": {
+      "id": "driver-06",
+      "name": "Nirav Trivedi",
+      "email": "driver06.demo@bustracker.app",
+      "phone": "+91-9800010206",
+      "assignedBusId": "bus-06",
+      "assignedRouteId": "route-6",
+      "status": "active"
+    },
+    "driver-07": {
+      "id": "driver-07",
+      "name": "Meet Bhatt",
+      "email": "driver07.demo@bustracker.app",
+      "phone": "+91-9800010207",
+      "assignedBusId": "bus-07",
+      "assignedRouteId": "route-7",
+      "status": "active"
+    },
+    "driver-08": {
+      "id": "driver-08",
+      "name": "Jay Raval",
+      "email": "driver08.demo@bustracker.app",
+      "phone": "+91-9800010208",
+      "assignedBusId": "bus-08",
+      "assignedRouteId": "route-8",
+      "status": "active"
+    },
+    "driver-09": {
+      "id": "driver-09",
+      "name": "Parth Parmar",
+      "email": "driver09.demo@bustracker.app",
+      "phone": "+91-9800010209",
+      "assignedBusId": "bus-09",
+      "assignedRouteId": "route-9",
+      "status": "active"
+    },
+    "driver-10": {
+      "id": "driver-10",
+      "name": "Yash Solanki",
+      "email": "driver10.demo@bustracker.app",
+      "phone": "+91-9800010210",
+      "assignedBusId": "bus-10",
+      "assignedRouteId": "route-10",
+      "status": "active"
+    },
+    "driver-11": {
+      "id": "driver-11",
+      "name": "Het Chauhan",
+      "email": "driver11.demo@bustracker.app",
+      "phone": "+91-9800010211",
+      "assignedBusId": "bus-11",
+      "assignedRouteId": "route-11",
+      "status": "active"
+    },
+    "driver-12": {
+      "id": "driver-12",
+      "name": "Om Dave",
+      "email": "driver12.demo@bustracker.app",
+      "phone": "+91-9800010212",
+      "assignedBusId": "bus-12",
+      "assignedRouteId": "route-12",
+      "status": "active"
+    },
+    "driver-13": {
+      "id": "driver-13",
+      "name": "Dhruv Vyas",
+      "email": "driver13.demo@bustracker.app",
+      "phone": "+91-9800010213",
+      "assignedBusId": "bus-13",
+      "assignedRouteId": "route-13",
+      "status": "active"
+    },
+    "driver-14": {
+      "id": "driver-14",
+      "name": "Rudra Pandya",
+      "email": "driver14.demo@bustracker.app",
+      "phone": "+91-9800010214",
+      "assignedBusId": "bus-14",
+      "assignedRouteId": "route-14",
+      "status": "active"
+    },
+    "driver-15": {
+      "id": "driver-15",
+      "name": "Smit Amin",
+      "email": "driver15.demo@bustracker.app",
+      "phone": "+91-9800010215",
+      "assignedBusId": "bus-15",
+      "assignedRouteId": "route-15",
+      "status": "active"
+    },
+    "driver-16": {
+      "id": "driver-16",
+      "name": "Arjun Rana",
+      "email": "driver16.demo@bustracker.app",
+      "phone": "+91-9800010216",
+      "assignedBusId": "bus-16",
+      "assignedRouteId": "route-16",
+      "status": "active"
+    },
+    "driver-17": {
+      "id": "driver-17",
+      "name": "Kabir Patel",
+      "email": "driver17.demo@bustracker.app",
+      "phone": "+91-9800010217",
+      "assignedBusId": "bus-17",
+      "assignedRouteId": "route-17",
+      "status": "active"
+    },
+    "driver-18": {
+      "id": "driver-18",
+      "name": "Ishaan Shah",
+      "email": "driver18.demo@bustracker.app",
+      "phone": "+91-9800010218",
+      "assignedBusId": "bus-18",
+      "assignedRouteId": "route-18",
+      "status": "active"
+    },
+    "driver-19": {
+      "id": "driver-19",
+      "name": "Om Joshi",
+      "email": "driver19.demo@bustracker.app",
+      "phone": "+91-9800010219",
+      "assignedBusId": "bus-19",
+      "assignedRouteId": "route-1",
+      "status": "active"
+    },
+    "driver-20": {
+      "id": "driver-20",
+      "name": "Ananya Desai",
+      "email": "driver20.demo@bustracker.app",
+      "phone": "+91-9800010220",
+      "assignedBusId": "bus-20",
+      "assignedRouteId": "route-2",
+      "status": "active"
+    },
+    "driver-21": {
+      "id": "driver-21",
+      "name": "Isha Trivedi",
+      "email": "driver21.demo@bustracker.app",
+      "phone": "+91-9800010221",
+      "assignedBusId": "bus-21",
+      "assignedRouteId": "route-3",
+      "status": "standby"
+    },
+    "driver-22": {
+      "id": "driver-22",
+      "name": "Diya Bhatt",
+      "email": "driver22.demo@bustracker.app",
+      "phone": "+91-9800010222",
+      "assignedBusId": "bus-22",
+      "assignedRouteId": "route-4",
+      "status": "standby"
+    }
+  },
+  "assignments": {
+    "assignment-01": {
+      "id": "assignment-01",
+      "busId": "bus-01",
+      "driverId": "driver-01",
+      "routeId": "route-1",
+      "status": "active",
+      "shift": "morning"
+    },
+    "assignment-02": {
+      "id": "assignment-02",
+      "busId": "bus-02",
+      "driverId": "driver-02",
+      "routeId": "route-2",
+      "status": "active",
+      "shift": "evening"
+    },
+    "assignment-03": {
+      "id": "assignment-03",
+      "busId": "bus-03",
+      "driverId": "driver-03",
+      "routeId": "route-3",
+      "status": "active",
+      "shift": "morning"
+    },
+    "assignment-04": {
+      "id": "assignment-04",
+      "busId": "bus-04",
+      "driverId": "driver-04",
+      "routeId": "route-4",
+      "status": "active",
+      "shift": "evening"
+    },
+    "assignment-05": {
+      "id": "assignment-05",
+      "busId": "bus-05",
+      "driverId": "driver-05",
+      "routeId": "route-5",
+      "status": "active",
+      "shift": "morning"
+    },
+    "assignment-06": {
+      "id": "assignment-06",
+      "busId": "bus-06",
+      "driverId": "driver-06",
+      "routeId": "route-6",
+      "status": "active",
+      "shift": "evening"
+    },
+    "assignment-07": {
+      "id": "assignment-07",
+      "busId": "bus-07",
+      "driverId": "driver-07",
+      "routeId": "route-7",
+      "status": "active",
+      "shift": "morning"
+    },
+    "assignment-08": {
+      "id": "assignment-08",
+      "busId": "bus-08",
+      "driverId": "driver-08",
+      "routeId": "route-8",
+      "status": "active",
+      "shift": "evening"
+    },
+    "assignment-09": {
+      "id": "assignment-09",
+      "busId": "bus-09",
+      "driverId": "driver-09",
+      "routeId": "route-9",
+      "status": "active",
+      "shift": "morning"
+    },
+    "assignment-10": {
+      "id": "assignment-10",
+      "busId": "bus-10",
+      "driverId": "driver-10",
+      "routeId": "route-10",
+      "status": "active",
+      "shift": "evening"
+    },
+    "assignment-11": {
+      "id": "assignment-11",
+      "busId": "bus-11",
+      "driverId": "driver-11",
+      "routeId": "route-11",
+      "status": "active",
+      "shift": "morning"
+    },
+    "assignment-12": {
+      "id": "assignment-12",
+      "busId": "bus-12",
+      "driverId": "driver-12",
+      "routeId": "route-12",
+      "status": "active",
+      "shift": "evening"
+    },
+    "assignment-13": {
+      "id": "assignment-13",
+      "busId": "bus-13",
+      "driverId": "driver-13",
+      "routeId": "route-13",
+      "status": "active",
+      "shift": "morning"
+    },
+    "assignment-14": {
+      "id": "assignment-14",
+      "busId": "bus-14",
+      "driverId": "driver-14",
+      "routeId": "route-14",
+      "status": "active",
+      "shift": "evening"
+    },
+    "assignment-15": {
+      "id": "assignment-15",
+      "busId": "bus-15",
+      "driverId": "driver-15",
+      "routeId": "route-15",
+      "status": "active",
+      "shift": "morning"
+    },
+    "assignment-16": {
+      "id": "assignment-16",
+      "busId": "bus-16",
+      "driverId": "driver-16",
+      "routeId": "route-16",
+      "status": "active",
+      "shift": "evening"
+    },
+    "assignment-17": {
+      "id": "assignment-17",
+      "busId": "bus-17",
+      "driverId": "driver-17",
+      "routeId": "route-17",
+      "status": "active",
+      "shift": "morning"
+    },
+    "assignment-18": {
+      "id": "assignment-18",
+      "busId": "bus-18",
+      "driverId": "driver-18",
+      "routeId": "route-18",
+      "status": "active",
+      "shift": "evening"
+    },
+    "assignment-19": {
+      "id": "assignment-19",
+      "busId": "bus-19",
+      "driverId": "driver-19",
+      "routeId": "route-1",
+      "status": "active",
+      "shift": "morning"
+    },
+    "assignment-20": {
+      "id": "assignment-20",
+      "busId": "bus-20",
+      "driverId": "driver-20",
+      "routeId": "route-2",
+      "status": "active",
+      "shift": "evening"
+    },
+    "assignment-21": {
+      "id": "assignment-21",
+      "busId": "bus-21",
+      "driverId": "driver-21",
+      "routeId": "route-3",
+      "status": "scheduled",
+      "shift": "morning"
+    },
+    "assignment-22": {
+      "id": "assignment-22",
+      "busId": "bus-22",
+      "driverId": "driver-22",
+      "routeId": "route-4",
+      "status": "scheduled",
+      "shift": "evening"
+    },
+    "assignment-23": {
+      "id": "assignment-23",
+      "busId": "bus-23",
+      "driverId": "driver-01",
+      "routeId": "route-5",
+      "status": "scheduled",
+      "shift": "morning"
+    },
+    "assignment-24": {
+      "id": "assignment-24",
+      "busId": "bus-24",
+      "driverId": "driver-02",
+      "routeId": "route-6",
+      "status": "scheduled",
+      "shift": "evening"
+    },
+    "assignment-25": {
+      "id": "assignment-25",
+      "busId": "bus-25",
+      "driverId": "driver-03",
+      "routeId": "route-7",
+      "status": "scheduled",
+      "shift": "morning"
+    },
+    "assignment-26": {
+      "id": "assignment-26",
+      "busId": "bus-26",
+      "driverId": "driver-04",
+      "routeId": "route-8",
+      "status": "scheduled",
+      "shift": "evening"
+    },
+    "assignment-27": {
+      "id": "assignment-27",
+      "busId": "bus-27",
+      "driverId": "driver-05",
+      "routeId": "route-9",
+      "status": "scheduled",
+      "shift": "morning"
+    },
+    "assignment-28": {
+      "id": "assignment-28",
+      "busId": "bus-28",
+      "driverId": "driver-06",
+      "routeId": "route-10",
+      "status": "scheduled",
+      "shift": "evening"
+    },
+    "assignment-29": {
+      "id": "assignment-29",
+      "busId": "bus-29",
+      "driverId": "driver-07",
+      "routeId": "route-11",
+      "status": "scheduled",
+      "shift": "morning"
+    },
+    "assignment-30": {
+      "id": "assignment-30",
+      "busId": "bus-30",
+      "driverId": "driver-08",
+      "routeId": "route-12",
+      "status": "scheduled",
+      "shift": "evening"
+    },
+    "assignment-31": {
+      "id": "assignment-31",
+      "busId": "bus-31",
+      "driverId": "driver-09",
+      "routeId": "route-13",
+      "status": "scheduled",
+      "shift": "morning"
+    },
+    "assignment-32": {
+      "id": "assignment-32",
+      "busId": "bus-32",
+      "driverId": "driver-10",
+      "routeId": "route-14",
+      "status": "scheduled",
+      "shift": "evening"
+    },
+    "assignment-33": {
+      "id": "assignment-33",
+      "busId": "bus-33",
+      "driverId": "driver-11",
+      "routeId": "route-15",
+      "status": "scheduled",
+      "shift": "morning"
+    },
+    "assignment-34": {
+      "id": "assignment-34",
+      "busId": "bus-34",
+      "driverId": "driver-12",
+      "routeId": "route-16",
+      "status": "scheduled",
+      "shift": "evening"
+    },
+    "assignment-35": {
+      "id": "assignment-35",
+      "busId": "bus-35",
+      "driverId": "driver-13",
+      "routeId": "route-17",
+      "status": "scheduled",
+      "shift": "morning"
+    },
+    "assignment-36": {
+      "id": "assignment-36",
+      "busId": "bus-36",
+      "driverId": "driver-14",
+      "routeId": "route-18",
+      "status": "scheduled",
+      "shift": "evening"
+    }
+  },
+  "liveLocations": {
+    "bus-01": {
+      "latitude": 22.312131,
+      "longitude": 73.1723,
+      "speed": 19,
+      "heading": 18,
+      "accuracy": 8,
+      "timestamp": 1789965001000,
+      "routeId": "route-1",
+      "driverId": "driver-01",
+      "status": "active"
+    },
+    "bus-02": {
+      "latitude": 22.3072,
+      "longitude": 73.189,
+      "speed": 20,
+      "heading": 36,
+      "accuracy": 8,
+      "timestamp": 1789965002000,
+      "routeId": "route-2",
+      "driverId": "driver-02",
+      "status": "active"
+    },
+    "bus-03": {
+      "latitude": 22.298,
+      "longitude": 73.206,
+      "speed": 21,
+      "heading": 54,
+      "accuracy": 8,
+      "timestamp": 1789965003000,
+      "routeId": "route-3",
+      "driverId": "driver-03",
+      "status": "active"
+    },
+    "bus-04": {
+      "latitude": 22.292,
+      "longitude": 73.188,
+      "speed": 22,
+      "heading": 72,
+      "accuracy": 8,
+      "timestamp": 1789965004000,
+      "routeId": "route-4",
+      "driverId": "driver-04",
+      "status": "active"
+    },
+    "bus-05": {
+      "latitude": 22.285,
+      "longitude": 73.145,
+      "speed": 23,
+      "heading": 90,
+      "accuracy": 8,
+      "timestamp": 1789965005000,
+      "routeId": "route-5",
+      "driverId": "driver-05",
+      "status": "active"
+    },
+    "bus-06": {
+      "latitude": 22.2725,
+      "longitude": 73.1958,
+      "speed": 24,
+      "heading": 108,
+      "accuracy": 8,
+      "timestamp": 1789965006000,
+      "routeId": "route-6",
+      "driverId": "driver-06",
+      "status": "active"
+    },
+    "bus-07": {
+      "latitude": 22.328,
+      "longitude": 73.236,
+      "speed": 25,
+      "heading": 126,
+      "accuracy": 8,
+      "timestamp": 1789965007000,
+      "routeId": "route-7",
+      "driverId": "driver-07",
+      "status": "active"
+    },
+    "bus-08": {
+      "latitude": 22.345,
+      "longitude": 73.172,
+      "speed": 26,
+      "heading": 144,
+      "accuracy": 8,
+      "timestamp": 1789965008000,
+      "routeId": "route-8",
+      "driverId": "driver-08",
+      "status": "active"
+    },
+    "bus-09": {
+      "latitude": 22.3,
+      "longitude": 73.21,
+      "speed": 27,
+      "heading": 162,
+      "accuracy": 8,
+      "timestamp": 1789965009000,
+      "routeId": "route-9",
+      "driverId": "driver-09",
+      "status": "active"
+    },
+    "bus-10": {
+      "latitude": 22.31,
+      "longitude": 73.16,
+      "speed": 28,
+      "heading": 180,
+      "accuracy": 8,
+      "timestamp": 1789965010000,
+      "routeId": "route-10",
+      "driverId": "driver-10",
+      "status": "active"
+    },
+    "bus-11": {
+      "latitude": 22.3,
+      "longitude": 73.148,
+      "speed": 29,
+      "heading": 198,
+      "accuracy": 8,
+      "timestamp": 1789965011000,
+      "routeId": "route-11",
+      "driverId": "driver-11",
+      "status": "active"
+    },
+    "bus-12": {
+      "latitude": 22.3235,
+      "longitude": 73.1865,
+      "speed": 18,
+      "heading": 216,
+      "accuracy": 8,
+      "timestamp": 1789965012000,
+      "routeId": "route-12",
+      "driverId": "driver-12",
+      "status": "active"
+    },
+    "bus-13": {
+      "latitude": 22.3235,
+      "longitude": 73.1865,
+      "speed": 19,
+      "heading": 234,
+      "accuracy": 8,
+      "timestamp": 1789965013000,
+      "routeId": "route-13",
+      "driverId": "driver-13",
+      "status": "active"
+    },
+    "bus-14": {
+      "latitude": 22.548,
+      "longitude": 73.228,
+      "speed": 20,
+      "heading": 252,
+      "accuracy": 8,
+      "timestamp": 1789965014000,
+      "routeId": "route-14",
+      "driverId": "driver-14",
+      "status": "active"
+    },
+    "bus-15": {
+      "latitude": 22.36,
+      "longitude": 73.36,
+      "speed": 21,
+      "heading": 270,
+      "accuracy": 8,
+      "timestamp": 1789965015000,
+      "routeId": "route-15",
+      "driverId": "driver-15",
+      "status": "active"
+    },
+    "bus-16": {
+      "latitude": 22.248,
+      "longitude": 73.11,
+      "speed": 22,
+      "heading": 288,
+      "accuracy": 8,
+      "timestamp": 1789965016000,
+      "routeId": "route-16",
+      "driverId": "driver-16",
+      "status": "active"
+    },
+    "bus-17": {
+      "latitude": 22.2725,
+      "longitude": 73.1958,
+      "speed": 23,
+      "heading": 306,
+      "accuracy": 8,
+      "timestamp": 1789965017000,
+      "routeId": "route-17",
+      "driverId": "driver-17",
+      "status": "active"
+    },
+    "bus-18": {
+      "latitude": 22.298,
+      "longitude": 73.265,
+      "speed": 24,
+      "heading": 324,
+      "accuracy": 8,
+      "timestamp": 1789965018000,
+      "routeId": "route-18",
+      "driverId": "driver-18",
+      "status": "active"
+    },
+    "bus-19": {
+      "latitude": 22.32162,
+      "longitude": 73.195111,
+      "speed": 25,
+      "heading": 342,
+      "accuracy": 8,
+      "timestamp": 1789965019000,
+      "routeId": "route-1",
+      "driverId": "driver-19",
+      "status": "active"
+    },
+    "bus-20": {
+      "latitude": 22.34,
+      "longitude": 73.205,
+      "speed": 26,
+      "heading": 0,
+      "accuracy": 8,
+      "timestamp": 1789965020000,
+      "routeId": "route-2",
+      "driverId": "driver-20",
+      "status": "active"
+    }
+  },
+  "live_locations": {
+    "route-1": {
+      "lat": 22.32162,
+      "lng": 73.195111,
+      "timestamp": 1789965019000,
+      "routeId": "route-1",
+      "busId": "bus-19",
+      "driverId": "driver-19",
+      "simulated": true
+    },
+    "route-2": {
+      "lat": 22.34,
+      "lng": 73.205,
+      "timestamp": 1789965020000,
+      "routeId": "route-2",
+      "busId": "bus-20",
+      "driverId": "driver-20",
+      "simulated": true
+    },
+    "route-3": {
+      "lat": 22.298,
+      "lng": 73.206,
+      "timestamp": 1789965003000,
+      "routeId": "route-3",
+      "busId": "bus-03",
+      "driverId": "driver-03",
+      "simulated": true
+    },
+    "route-4": {
+      "lat": 22.292,
+      "lng": 73.188,
+      "timestamp": 1789965004000,
+      "routeId": "route-4",
+      "busId": "bus-04",
+      "driverId": "driver-04",
+      "simulated": true
+    },
+    "route-5": {
+      "lat": 22.285,
+      "lng": 73.145,
+      "timestamp": 1789965005000,
+      "routeId": "route-5",
+      "busId": "bus-05",
+      "driverId": "driver-05",
+      "simulated": true
+    },
+    "route-6": {
+      "lat": 22.2725,
+      "lng": 73.1958,
+      "timestamp": 1789965006000,
+      "routeId": "route-6",
+      "busId": "bus-06",
+      "driverId": "driver-06",
+      "simulated": true
+    },
+    "route-7": {
+      "lat": 22.328,
+      "lng": 73.236,
+      "timestamp": 1789965007000,
+      "routeId": "route-7",
+      "busId": "bus-07",
+      "driverId": "driver-07",
+      "simulated": true
+    },
+    "route-8": {
+      "lat": 22.345,
+      "lng": 73.172,
+      "timestamp": 1789965008000,
+      "routeId": "route-8",
+      "busId": "bus-08",
+      "driverId": "driver-08",
+      "simulated": true
+    },
+    "route-9": {
+      "lat": 22.3,
+      "lng": 73.21,
+      "timestamp": 1789965009000,
+      "routeId": "route-9",
+      "busId": "bus-09",
+      "driverId": "driver-09",
+      "simulated": true
+    },
+    "route-10": {
+      "lat": 22.31,
+      "lng": 73.16,
+      "timestamp": 1789965010000,
+      "routeId": "route-10",
+      "busId": "bus-10",
+      "driverId": "driver-10",
+      "simulated": true
+    },
+    "route-11": {
+      "lat": 22.3,
+      "lng": 73.148,
+      "timestamp": 1789965011000,
+      "routeId": "route-11",
+      "busId": "bus-11",
+      "driverId": "driver-11",
+      "simulated": true
+    },
+    "route-12": {
+      "lat": 22.3235,
+      "lng": 73.1865,
+      "timestamp": 1789965012000,
+      "routeId": "route-12",
+      "busId": "bus-12",
+      "driverId": "driver-12",
+      "simulated": true
+    },
+    "route-13": {
+      "lat": 22.3235,
+      "lng": 73.1865,
+      "timestamp": 1789965013000,
+      "routeId": "route-13",
+      "busId": "bus-13",
+      "driverId": "driver-13",
+      "simulated": true
+    },
+    "route-14": {
+      "lat": 22.548,
+      "lng": 73.228,
+      "timestamp": 1789965014000,
+      "routeId": "route-14",
+      "busId": "bus-14",
+      "driverId": "driver-14",
+      "simulated": true
+    },
+    "route-15": {
+      "lat": 22.36,
+      "lng": 73.36,
+      "timestamp": 1789965015000,
+      "routeId": "route-15",
+      "busId": "bus-15",
+      "driverId": "driver-15",
+      "simulated": true
+    },
+    "route-16": {
+      "lat": 22.248,
+      "lng": 73.11,
+      "timestamp": 1789965016000,
+      "routeId": "route-16",
+      "busId": "bus-16",
+      "driverId": "driver-16",
+      "simulated": true
+    },
+    "route-17": {
+      "lat": 22.2725,
+      "lng": 73.1958,
+      "timestamp": 1789965017000,
+      "routeId": "route-17",
+      "busId": "bus-17",
+      "driverId": "driver-17",
+      "simulated": true
+    },
+    "route-18": {
+      "lat": 22.298,
+      "lng": 73.265,
+      "timestamp": 1789965018000,
+      "routeId": "route-18",
+      "busId": "bus-18",
+      "driverId": "driver-18",
+      "simulated": true
+    }
+  }
+}

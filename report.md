@@ -249,7 +249,7 @@ Static data file containing 3 demo routes. Each route has:
 - `source` — starting point.
 - `landmarks` — ordered array of stops, each with a name, latitude, and longitude.
 
-Route 1 (North Campus) uses road-snapped coordinates verified against the OSRM routing API to ensure stop markers appear on actual roads.
+Route 1 (Alkapuri–Karelibaug Corridor) uses road-snapped coordinates verified against the OSRM routing API to ensure stop markers appear on actual roads.
 
 ---
 

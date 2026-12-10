@@ -23,5 +23,12 @@ dist-ssr
 *.sln
 *.sw?
 
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+
 # Firebase service account key — never commit this
 server/serviceAccountKey.json
+*serviceAccountKey*.json
+

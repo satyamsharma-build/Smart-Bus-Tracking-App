@@ -2,37 +2,60 @@
 // DRIVER DASHBOARD
 // =============================================
 // Driver selects a route, then clicks "Start Sharing Location".
-// Can choose between real GPS or browser route simulation.
-// Every 5 seconds, route coordinates are sent to Firebase.
+// Every 5 seconds, live GPS coordinates are sent to Firebase.
 // Driver clicks "Stop Sharing Location" to stop.
 // =============================================
 
-import { useState, useRef, useEffect } from "react"
+import { useState, useRef, useEffect, useMemo } from "react"
 import { ref, set } from "firebase/database"
 import { db } from "../firebase"
-import routes from "../data/routes"
+import { useAuth } from "../hooks/useAuth"
+import { useRoutes, useBuses } from "../hooks/useAppData"
+import { ROLES, normalizeRole } from "../data/roles"
+import DriverOccupancyControl from "./DriverOccupancyControl"
 
 function DriverDashboard() {
-    const [selectedRoute, setSelectedRoute] = useState(routes[0])
+    const { profile, role, user, isAdmin } = useAuth()
+    const { routes: allRoutes } = useRoutes()
+    const { buses } = useBuses()
+    const routes = useMemo(() => {
+        const assignedId = profile?.assignedRouteId
+        if (normalizeRole(role) === ROLES.DRIVER && assignedId) {
+            const assigned = allRoutes.filter((r) => r.id === assignedId)
+            if (assigned.length) return assigned
+        }
+        return allRoutes
+    }, [allRoutes, profile, role])
+
+    const [selectedRouteId, setSelectedRouteId] = useState(null)
     const [isSharing, setIsSharing] = useState(false)
-    const [useSimulation, setUseSimulation] = useState(true) // default to simulation for high-fidelity testing
     const [statusMsg, setStatusMsg] = useState("")
     
     const intervalRef = useRef(null)
-    const simulateIndexRef = useRef(0)
-    
-    // Hold latest values in refs to prevent stale closure problems inside setInterval
-    const selectedRouteRef = useRef(selectedRoute)
-    const useSimulationRef = useRef(useSimulation)
 
-    // Keep refs in sync
+    const selectedRoute = useMemo(() => {
+        if (selectedRouteId) {
+            const found = routes.find((r) => r.id === selectedRouteId)
+            if (found) return found
+        }
+        const assigned = routes.find((r) => r.id === profile?.assignedRouteId)
+        return assigned || routes[0] || null
+    }, [routes, selectedRouteId, profile?.assignedRouteId])
+
+    const assignedBusId = useMemo(() => {
+        return profile?.assignedBusId || profile?.busId || selectedRoute?.assignedBusId || selectedRoute?.busId || "bus-01"
+    }, [profile, selectedRoute])
+
+    const assignedBus = useMemo(() => {
+        return buses.find((b) => b.id === assignedBusId || b.busNumber === assignedBusId) || null
+    }, [buses, assignedBusId])
+    
+    // Hold latest selectedRoute in a ref to prevent stale closure problems inside setInterval
+    const selectedRouteRef = useRef(selectedRoute)
+
     useEffect(() => {
         selectedRouteRef.current = selectedRoute
     }, [selectedRoute])
-
-    useEffect(() => {
-        useSimulationRef.current = useSimulation
-    }, [useSimulation])
 
     // Cleanup interval on unmount
     useEffect(() => {
@@ -43,10 +66,10 @@ function DriverDashboard() {
         }
     }, [])
 
+    const lastCoordsRef = useRef(null)
+
     const handleRouteChange = (e) => {
-        const r = routes.find((r) => r.id === e.target.value)
-        setSelectedRoute(r)
-        simulateIndexRef.current = 0 // reset simulator step when route changes
+        setSelectedRouteId(e.target.value)
     }
 
     const startSharing = () => {
@@ -56,59 +79,91 @@ function DriverDashboard() {
         intervalRef.current = setInterval(sendLocation, 5000)
     }
 
+    const writeLiveLocation = (route, coords, extra = {}) => {
+        const busId = profile?.assignedBusId || route.assignedBusId || extra.busId || "bus-01"
+        const driverId = extra.driverId || route.driverId || profile?.name || "driver-01"
+        const status = extra.status || "active"
+        const speed = extra.speed ?? (status === "active" ? 22 : 0)
+        const heading = extra.heading ?? 0
+
+        lastCoordsRef.current = coords
+
+        const payload = {
+            lat: coords.lat,
+            lng: coords.lng,
+            timestamp: Date.now(),
+            routeId: route.id,
+            busId,
+            driverId,
+            speed,
+            heading,
+            status,
+            simulated: extra.simulated ?? false,
+        }
+        const busPayload = {
+            latitude: coords.lat,
+            longitude: coords.lng,
+            speed,
+            heading,
+            accuracy: extra.accuracy ?? 8,
+            timestamp: payload.timestamp,
+            routeId: route.id,
+            driverId: driverId || "",
+            status,
+        }
+        return set(ref(db, `live_locations/${route.id}`), payload).then(() =>
+            set(ref(db, `liveLocations/${busId}`), busPayload).catch((err) => {
+                console.warn("liveLocations write skipped:", err.message)
+            })
+        )
+    }
+
     const sendLocation = () => {
         const route = selectedRouteRef.current
-        const simulationActive = useSimulationRef.current
-
-        if (simulationActive) {
-            const index = simulateIndexRef.current
-            const targetStop = route.landmarks[index]
-
-            if (targetStop) {
-                set(ref(db, `live_locations/${route.id}`), {
-                    lat: targetStop.lat,
-                    lng: targetStop.lng,
-                    timestamp: Date.now(),
-                    routeId: route.id,
-                    simulated: true,
-                })
-
-                setStatusMsg(`Landmark "${targetStop.name}" broadcasted at ${new Date().toLocaleTimeString()}`)
-                simulateIndexRef.current = (index + 1) % route.landmarks.length
-            } else {
-                setStatusMsg("Error: Route has no landmarks.")
-            }
-        } else {
-            // Real GPS location
-            if (!navigator.geolocation) {
-                setStatusMsg("Error: Geolocation is not supported by your browser.")
-                setIsSharing(false)
-                if (intervalRef.current) {
-                    clearInterval(intervalRef.current)
-                    intervalRef.current = null
-                }
-                return
-            }
-
-            navigator.geolocation.getCurrentPosition(
-                (position) => {
-                    const { latitude, longitude } = position.coords
-
-                    set(ref(db, `live_locations/${route.id}`), {
-                        lat: latitude,
-                        lng: longitude,
-                        timestamp: Date.now(),
-                        routeId: route.id,
-                        simulated: false,
-                    })
-
-                    setStatusMsg(`Live coordinates sent at ${new Date().toLocaleTimeString()}`)
-                },
-                (error) => {
-                    setStatusMsg(`Error securing GPS: ${error.message}`)
-                }
-            )
+        if (!route) {
+            setStatusMsg("Error: No route selected.")
+            return
         }
+
+        if (!navigator.geolocation) {
+            setStatusMsg("Error: Geolocation is not supported by your browser.")
+            setIsSharing(false)
+            if (intervalRef.current) {
+                clearInterval(intervalRef.current)
+                intervalRef.current = null
+            }
+            return
+        }
+
+        navigator.geolocation.getCurrentPosition(
+            (position) => {
+                const { latitude, longitude, speed, heading, accuracy } = position.coords
+
+                writeLiveLocation(
+                    route,
+                    { lat: latitude, lng: longitude },
+                    {
+                        simulated: false,
+                        speed: speed ? Math.round(speed * 3.6) : 20, // convert m/s to km/h or fallback
+                        heading: heading || 0,
+                        accuracy: accuracy || 0,
+                        driverId: route.driverId || profile?.name,
+                        status: "active",
+                    }
+                )
+                    .then(() => {
+                        setStatusMsg(`Live coordinates sent at ${new Date().toLocaleTimeString()}`)
+                    })
+                    .catch((err) => {
+                        setStatusMsg(`Broadcast rejected by server: ${err.message}`)
+                        setIsSharing(false)
+                        if (intervalRef.current) clearInterval(intervalRef.current)
+                    })
+            },
+            (error) => {
+                setStatusMsg(`Error securing GPS: ${error.message}`)
+            }
+        )
     }
 
     const stopSharing = () => {
@@ -117,9 +172,15 @@ function DriverDashboard() {
             intervalRef.current = null
         }
         setIsSharing(false)
-        simulateIndexRef.current = 0
         setStatusMsg("Location sharing stopped.")
+
+        // Broadcast offline status to immediately update passengers
+        const route = selectedRouteRef.current
+        if (route && lastCoordsRef.current) {
+            writeLiveLocation(route, lastCoordsRef.current, { status: "offline", speed: 0 }).catch(() => {})
+        }
     }
+
 
     return (
         <div className="driver-dashboard">
@@ -136,9 +197,9 @@ function DriverDashboard() {
                 <label className="driver-label">Select Your Route:</label>
                 <select
                     className="route-select"
-                    value={selectedRoute.id}
+                    value={selectedRoute?.id || ""}
                     onChange={handleRouteChange}
-                    disabled={isSharing}
+                    disabled={isSharing || !selectedRoute}
                 >
                     {routes.map((r) => (
                         <option key={r.id} value={r.id}>
@@ -148,64 +209,43 @@ function DriverDashboard() {
                 </select>
             </div>
 
-            {/* Location Source Selector (Simulated vs Real GPS) */}
-            <div className="driver-section">
-                <label className="driver-label">Location Source Mode:</label>
-                <div className="role-buttons" style={{ marginTop: "4px" }}>
-                    <button
-                        type="button"
-                        className={`role-btn ${useSimulation ? "active" : ""}`}
-                        onClick={() => setUseSimulation(true)}
-                        disabled={isSharing}
-                        style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: "8px" }}
-                    >
-                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-                            <path d="M12 6v3l4-4-4-4v3c-4.42 0-8 3.58-8 8 0 1.57.46 3.03 1.24 4.26L6.7 14.8c-.45-.83-.7-1.79-.7-2.8 0-3.31 2.69-6 6-6zm6.76 1.74L17.3 9.2c.44.84.7 1.79.7 2.8 0 3.31-2.69 6-6 6v-3l-4 4 4 4v-3c4.42 0 8-3.58 8-8 0-1.57-.46-3.03-1.24-4.26z"/>
-                        </svg>
-                        Simulated Ride
-                    </button>
-                    <button
-                        type="button"
-                        className={`role-btn ${!useSimulation ? "active" : ""}`}
-                        onClick={() => setUseSimulation(false)}
-                        disabled={isSharing}
-                        style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: "8px" }}
-                    >
-                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
-                        </svg>
-                        Real Device GPS
-                    </button>
-                </div>
-            </div>
-
             {/* Selected route info */}
             <div className="driver-route-info">
                 <p style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                     <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" style={{ color: "var(--text-light)" }}>
                         <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
                     </svg>
-                    Source: {selectedRoute.source}
+                    Source: {selectedRoute?.source || "—"}
                 </p>
                 <p style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                     <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" style={{ color: "var(--text-light)" }}>
                         <path d="M14.4 6L14 4H5v17h2v-7h5.6l.4 2h7V6h-5.6z"/>
                     </svg>
-                    Destination: {selectedRoute.destination || selectedRoute.landmarks[selectedRoute.landmarks.length - 1]?.name}
+                    Destination: {selectedRoute?.destination || selectedRoute?.landmarks?.[selectedRoute.landmarks.length - 1]?.name}
                 </p>
                 <p style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                     <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ color: "var(--text-light)" }}>
                         <circle cx="12" cy="12" r="10" />
                         <circle cx="12" cy="12" r="3" fill="currentColor" />
                     </svg>
-                    Total Stops: {selectedRoute.landmarks.length}
+                    Total Stops: {selectedRoute?.landmarks?.length || 0}
                 </p>
                 <ol className="driver-landmarks">
-                    {selectedRoute.landmarks.map((lm, i) => (
+                    {(selectedRoute?.landmarks || []).map((lm, i) => (
                         <li key={i}>{lm.name}</li>
                     ))}
                 </ol>
             </div>
+
+            {/* Live Passenger Occupancy Section (Driver UI) */}
+            <DriverOccupancyControl
+                busId={assignedBusId}
+                busNumber={assignedBus?.busNumber || assignedBus?.registrationNumber || assignedBusId}
+                fallbackCapacity={assignedBus?.capacity || 40}
+                userProfile={profile}
+                currentUser={user}
+                isAdmin={isAdmin}
+            />
 
             {/* Start / Stop buttons */}
             <div className="driver-buttons">

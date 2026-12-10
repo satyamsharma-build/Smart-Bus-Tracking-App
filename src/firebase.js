@@ -9,20 +9,20 @@
 import { initializeApp } from "firebase/app"
 import { getAuth } from "firebase/auth"
 import { getDatabase } from "firebase/database"
+import { getFirestore } from "firebase/firestore"
 
 // 🔴 REPLACE THESE VALUES WITH YOUR FIREBASE CONFIG
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const env = typeof import.meta !== "undefined" && import.meta.env ? import.meta.env : {}
+
 const firebaseConfig = {
-  apiKey: "AIzaSyAioJGZ8GOOJnpKHKrzKu0sE_W9A0RGQbg",
-  authDomain: "bus-tracker-a375c.firebaseapp.com",
-  // 🔴 databaseURL is REQUIRED for Realtime Database to work.
-  // Format: https://<your-project-id>-default-rtdb.firebaseio.com
-  databaseURL: "https://bus-tracker-a375c-default-rtdb.firebaseio.com",
-  projectId: "bus-tracker-a375c",
-  storageBucket: "bus-tracker-a375c.firebasestorage.app",
-  messagingSenderId: "466471166818",
-  appId: "1:466471166818:web:8d622e02ada2866d57023b",
-  measurementId: "G-M0F0T6BNDZ"
+  apiKey: env.VITE_FIREBASE_API_KEY || "AIzaSyAioJGZ8GOOJnpKHKrzKu0sE_W9A0RGQbg",
+  authDomain: env.VITE_FIREBASE_AUTH_DOMAIN || "bus-tracker-a375c.firebaseapp.com",
+  databaseURL: env.VITE_FIREBASE_DATABASE_URL || "https://bus-tracker-a375c-default-rtdb.firebaseio.com",
+  projectId: env.VITE_FIREBASE_PROJECT_ID || "bus-tracker-a375c",
+  storageBucket: env.VITE_FIREBASE_STORAGE_BUCKET || "bus-tracker-a375c.firebasestorage.app",
+  messagingSenderId: env.VITE_FIREBASE_MESSAGING_SENDER_ID || "466471166818",
+  appId: env.VITE_FIREBASE_APP_ID || "1:466471166818:web:8d622e02ada2866d57023b",
+  measurementId: env.VITE_FIREBASE_MEASUREMENT_ID || "G-M0F0T6BNDZ"
 };
 
 // Initialize Firebase app
@@ -33,3 +33,7 @@ export const auth = getAuth(app)
 
 // Firebase Realtime Database instance
 export const db = getDatabase(app)
+
+// Firebase Firestore instance
+export const firestore = getFirestore(app)
+export const dbFirestore = firestore

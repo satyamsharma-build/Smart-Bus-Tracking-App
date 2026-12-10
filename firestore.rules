@@ -1,0 +1,133 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Check if the request is from an authenticated user
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if the user is acting on their own document
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Check if the user is an admin:
+    // 1. Through custom claims: request.auth.token.admin == true
+    // 2. Or through the authoritative user document role in Firestore
+    function isAdmin() {
+      return isAuthenticated() && (
+        request.auth.token.admin == true ||
+        (exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+         get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin')
+      );
+    }
+
+    // Check if the user is a driver
+    function isDriver() {
+      return isAuthenticated() &&
+        exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'driver';
+    }
+
+    // Check if a driver is authorized to update a specific bus
+    // (driver's assignedBusId or busId must match the busId being updated)
+    function isAssignedToThisBus(busId) {
+      let userDoc = get(/databases/$(database)/documents/users/$(request.auth.uid));
+      let assignedBusId = userDoc.data.get('assignedBusId', null);
+      let busIdField = userDoc.data.get('busId', null);
+      return assignedBusId == busId || busIdField == busId;
+    }
+
+    // Occupancy-only fields that a driver is allowed to update
+    function isOccupancyUpdate() {
+      let allowedKeys = ['currentOccupancy', 'updatedAt', 'lastAction', 'lastDelta', 'driverId'];
+      let incomingKeys = request.resource.data.keys();
+      return incomingKeys.hasOnly(allowedKeys) ||
+             (incomingKeys.hasAll(['currentOccupancy', 'updatedAt']) &&
+              incomingKeys.size() <= 5);
+    }
+
+    match /users/{userId} {
+      // Authenticated users can read their own profile; Admins can read all profiles
+      allow read: if isAuthenticated() && (isOwner(userId) || isAdmin());
+
+      // Public registration creation:
+      // Must be authenticated with Firebase Auth matching userId.
+      // Enforces strict default role: 'user', status: 'active', and null/empty bus/route assignments.
+      // Public client CANNOT submit role: 'admin' or 'driver'.
+      // Admins can also create user records directly.
+      allow create: if isAuthenticated() && (
+        isAdmin() ||
+        (
+          isOwner(userId) &&
+          request.resource.data.role == 'user' &&
+          request.resource.data.status == 'active' &&
+          request.resource.data.email == request.auth.token.email &&
+          (!('busId' in request.resource.data) || request.resource.data.busId == null) &&
+          (!('routeId' in request.resource.data) || request.resource.data.routeId == null)
+        )
+      );
+
+      // Updates:
+      // Regular users can only update their own non-privileged details (name, phone).
+      // They CANNOT modify their role, status, busId, or routeId.
+      // Admins can update all fields.
+      allow update: if isAuthenticated() && (
+        isAdmin() ||
+        (
+          isOwner(userId) &&
+          request.resource.data.role == resource.data.role &&
+          request.resource.data.status == resource.data.status &&
+          request.resource.data.email == resource.data.email &&
+          (!('busId' in request.resource.data) || request.resource.data.busId == resource.data.busId) &&
+          (!('routeId' in request.resource.data) || request.resource.data.routeId == resource.data.routeId)
+        )
+      );
+
+      // Deletes: Only Admins can delete user profiles
+      allow delete: if isAdmin();
+    }
+
+    // ─── BUSES COLLECTION (Firestore) ──────────────────────────────────────────
+    // Used for live occupancy tracking.
+    // Admins can read/write all bus data.
+    // Authenticated users can read bus data (to view occupancy).
+    // Only assigned drivers can update occupancy fields on their bus.
+    match /buses/{busId} {
+      // All authenticated users can read live occupancy data
+      allow read: if isAuthenticated();
+
+      // Admins can create/modify all bus documents
+      allow create, update: if isAdmin();
+
+      // Assigned drivers can update occupancy fields ONLY on their assigned bus
+      // Security: checks driver's assignedBusId matches the document being updated.
+      // Additional check: only occupancy-related fields can be changed by drivers.
+      allow update: if isAuthenticated() &&
+                       isDriver() &&
+                       isAssignedToThisBus(busId) &&
+                       isOccupancyUpdate();
+
+      // Only admins can delete bus documents
+      allow delete: if isAdmin();
+
+      // ─── OCCUPANCY LOGS SUBCOLLECTION ─────────────────────────────────────
+      // Append-only audit log for occupancy changes.
+      // Any authenticated driver/admin can write logs for their bus.
+      // Admins can read all logs; Drivers can read logs for their bus.
+      match /occupancy_logs/{logId} {
+        allow read: if isAuthenticated() && (
+          isAdmin() ||
+          (isDriver() && isAssignedToThisBus(busId))
+        );
+        allow create: if isAuthenticated() && (
+          isAdmin() ||
+          (isDriver() && isAssignedToThisBus(busId))
+        );
+        // Logs are append-only — no updates or deletes
+        allow update, delete: if isAdmin();
+      }
+    }
+  }
+}

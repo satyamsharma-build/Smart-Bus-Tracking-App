@@ -8,7 +8,8 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "simulate": "node server/simulate.js"
+    "simulate": "node server/simulate.js",
+    "seed": "node scripts/seed-demo-data.mjs"
   },
   "dependencies": {
     "firebase": "^12.12.0",

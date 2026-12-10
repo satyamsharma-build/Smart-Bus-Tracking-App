@@ -1,90 +1,160 @@
 // =============================================
 // MAIN APP COMPONENT
 // =============================================
-// Controls which page is shown based on login state and role.
+// Authoritative role verification via Firebase Realtime Database.
 // Flow:
-//   Not logged in → Login page
+//   Loading auth / role → Loading screen
+//   Not logged in → Login / Signup page
 //   Logged in as driver → Driver Dashboard
-//   Logged in as user → Home (route cards)
+//   Logged in as student/staff → Home (route cards)
+//   Manual navigation to driver route → Protected by RoleProtectedRoute
 // =============================================
 
 import { useState, useEffect } from "react"
-import { onAuthStateChanged } from "firebase/auth"
-import { auth } from "./firebase"
+import { AuthProvider, useAuth } from "./hooks/useAuth"
 import Login from "./components/Login"
 import NavBar from "./components/NavBar"
 import Home from "./components/Home"
 import DriverDashboard from "./components/DriverDashboard"
+import AdminDashboard from "./components/AdminDashboard"
+import ProtectedRoute from "./components/ProtectedRoute"
+import RoleProtectedRoute from "./components/RoleProtectedRoute"
 
-function App() {
-  // null = still checking auth, { role } = logged in, "guest" = not logged in
-  const [user, setUser] = useState(null)
-  const [authChecked, setAuthChecked] = useState(false)
+function AppContent() {
+  const { user, loading, isDriver, isAdmin } = useAuth()
+  const [explicitView, setExplicitView] = useState(() => {
+    if (typeof window !== "undefined") {
+      const hash = window.location.hash
+      const path = window.location.pathname
+      if (hash.includes("admin") || path.includes("admin")) return "admin"
+      if (hash.includes("driver") || path.includes("driver")) return "driver"
+      if (hash.includes("home") || hash.includes("routes")) return "home"
+    }
+    return null
+  })
 
+  // Synchronize hash / URL changes (e.g. #/admin, #/driver, #/home)
   useEffect(() => {
-    // onAuthStateChanged fires once on load with the persisted session (if any),
-    // then again whenever the user logs in or out.
-    // This is what keeps the user logged in after a page refresh.
-    const unsubscribe = onAuthStateChanged(auth, (firebaseUser) => {
-      if (firebaseUser) {
-        // User is still logged in — restore role from localStorage
-        const savedRole = localStorage.getItem("userRole") || "user"
-        setUser({ role: savedRole })
-      } else {
-        // No session found — show login
-        setUser(null)
+    const handleHashChange = () => {
+      const hash = window.location.hash
+      if (hash.includes("admin")) {
+        setExplicitView("admin")
+      } else if (hash.includes("driver")) {
+        setExplicitView("driver")
+      } else if (hash.includes("home") || hash.includes("routes")) {
+        setExplicitView("home")
       }
-      // Auth check is done, safe to render now
-      setAuthChecked(true)
-    })
+    }
 
-    // Cleanup listener on unmount
-    return () => unsubscribe()
+    window.addEventListener("hashchange", handleHashChange)
+    return () => window.removeEventListener("hashchange", handleHashChange)
   }, [])
 
-  // Called by Login component after successful Firebase auth
-  const handleLogin = (role) => {
-    // Save role to localStorage so it survives page refresh
-    localStorage.setItem("userRole", role)
-    setUser({ role })
-  }
-
-  // Called by NavBar logout button
-  const handleLogout = () => {
-    localStorage.removeItem("userRole")
-    setUser(null)
-  }
-
-  // Don't render anything until Firebase has checked the session.
-  // Prevents a flash of the login page on refresh.
-  if (!authChecked) {
+  // Prevent flash while verifying Firebase session & database profile
+  if (loading) {
     return (
-      <div style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "100vh", fontSize: "18px", color: "#1e3a8a" }}>
-        Loading...
+      <div
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          justifyContent: "center",
+          height: "100vh",
+          gap: "14px",
+          color: "var(--primary, #1e3a8a)",
+          background: "var(--bg-main, #f8fafc)",
+        }}
+      >
+        <div
+          style={{
+            width: "40px",
+            height: "40px",
+            border: "4px solid rgba(30, 58, 138, 0.15)",
+            borderTop: "4px solid #1e3a8a",
+            borderRadius: "50%",
+            animation: "app-spin 0.8s linear infinite",
+          }}
+        />
+        <div style={{ fontSize: "16px", fontWeight: "600", color: "#1e3a8a" }}>
+          Authenticating Bus Tracker...
+        </div>
+        <style>{`
+          @keyframes app-spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+          }
+        `}</style>
       </div>
     )
   }
 
-  // Not logged in → show login page
+  // Not logged in → Show Login / Signup view
   if (!user) {
-    return <Login onLogin={handleLogin} />
+    return <Login />
   }
 
-  // Logged in → show navbar + correct dashboard
+  // Determine active view:
+  // If user is Admin, default to "admin" unless they explicitly chose "home" or "driver"
+  const defaultView = isAdmin ? "admin" : isDriver ? "driver" : "home"
+  const activeView =
+    isAdmin && explicitView !== "home" && explicitView !== "driver"
+      ? "admin"
+      : explicitView || defaultView
+
   return (
     <div className="app-container">
-      <NavBar onLogout={handleLogout} />
+      <NavBar
+        currentView={activeView}
+        onViewChange={(view) => {
+          setExplicitView(view)
+          window.location.hash = `#/${view}`
+        }}
+      />
 
       <div className="page-content">
-        {user.role === "driver" ? (
-          // Driver sees the driver dashboard
-          <DriverDashboard />
+        {activeView === "admin" ? (
+          // Admin Dashboard strictly protected by RoleProtectedRoute
+          <RoleProtectedRoute
+            allowedRoles={["admin"]}
+            onRedirect={() => {
+              setExplicitView("home")
+              window.location.hash = "#/home"
+            }}
+          >
+            <AdminDashboard
+              onViewRoute={() => {
+                setExplicitView("home")
+                window.location.hash = "#/home"
+              }}
+            />
+          </RoleProtectedRoute>
+        ) : activeView === "driver" ? (
+          // Driver Dashboard strictly protected by RoleProtectedRoute
+          <RoleProtectedRoute
+            allowedRoles={["driver", "admin"]}
+            onRedirect={() => {
+              setExplicitView("home")
+              window.location.hash = "#/home"
+            }}
+          >
+            <DriverDashboard />
+          </RoleProtectedRoute>
         ) : (
-          // Student/Parent/Staff sees route cards
+          // Student / Staff / Parent Home view
           <Home />
         )}
       </div>
     </div>
+  )
+}
+
+function App() {
+  return (
+    <AuthProvider>
+      <ProtectedRoute fallback={<Login />}>
+        <AppContent />
+      </ProtectedRoute>
+    </AuthProvider>
   )
 }
 
